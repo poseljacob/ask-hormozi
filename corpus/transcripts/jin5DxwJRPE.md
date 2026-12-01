@@ -1,0 +1,30 @@
+---
+episode_id: "jin5DxwJRPE"
+title: "“Why Would a Mentor Help Me?”"
+published: "2026-11-18"
+duration_seconds: 238
+episode_url: "https://www.youtube.com/watch?v=jin5DxwJRPE"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# “Why Would a Mentor Help Me?”
+
+Video: [https://www.youtube.com/watch?v=jin5DxwJRPE](https://www.youtube.com/watch?v=jin5DxwJRPE)
+Published: 2026-11-18
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=jin5DxwJRPE&t=0s)
+
+Like I started gym when I was 12. Two years old. Like brick and mortar, signed a lease, 60,000. It was stupid. I had no idea what I was doing. But I did have I did sign I was I you know, kudos to younger me. Uh I had a mentor early on who was in the gym world, >> great. >> right? >> So you could get advice and learn from. >> Yes. And it was still it was still incredibly hard. But I got I was able to just get you know, suck everything like a you know, >> Fire fire hose? >> a vacuum cleaner. [laughter] Um to get all the information I needed to just barely keep my head above water until and then things started to work out because I just I would every weekend I'd go and drive over to a gym owner and say, why do you do this? Why is your lobby like this? How how many leads do you convert? How do you call like whatever? And so I just kept doing that every single weekend and because I was such a young guy, >> You go help this guy out. Yeah, yeah. >> Exactly. And I have a lot to I owe a lot to those older entrepreneurs who helped me out. And so in some ways a lot of what I do at acquisition.com is kind of my my small way of paying it forward. >> And one of the cool things is when you're someone who's getting started and you're going out and humbly asking for advice, but you're taking the actions. Hey, I'm launching this thing. I'm taking the steps. I'm just trying to figure it out, but I'm taking the actions and I'm in the process. People usually want to give advice and support and say, hey, why don't you come check out and we'll go up for lunch or whatever it is. But if you're just saying, I want to do this, but I'm not taking any action, >> Yeah. >> people are less likely to help you. Maybe they'll help you a little bit, but they see you struggling and trying and like >> Yeah. >> leaping before you're ready. It's like, all right, cool, let's help you get it going. >> I love the saying luck favors the prepared. >> Mhm. >> So
+
+## [01:30](https://www.youtube.com/watch?v=jin5DxwJRPE&t=90s)
+
+like if you if you want to go ask, you know, Lewis to have you on or to get Lewis on your show, right? Well, what do you do? You don't just ask Lewis. You show how much you've prepared. You say, hey, I went through 50 hours of your content. These are nine questions that have never been asked to you before that I think would be really good. I've got two guys, two buddies of mine from college who are going to also video it. I've I've got this uh church basement that I can get the lighting to look really cool so we can make it cinematic. Cuz to be real, I know I don't have the audience that you have, but I can help least give you clips that will distribute and actually convert for you, and hopefully that's enough of value add. Now, Lewis might not say yes, but if you do that 100 times, count in hundreds, >> Right. >> one Lewis will say yes. >> Right. >> And everyone loves to help people who help themselves, always. Because the the biggest fear that anyone who gives advice has is that someone takes the advice and does nothing. >> Exactly. >> won't they didn't learn. They didn't change their behavior. >> That's true. Right? >> So waste the time. >> So you don't feel like you're teaching. You only teach if they change their behavior. If they change their behavior, they learned. And so everyone, many people like being a teacher. I think a teaching role is nice. I think most people feel good about it. But you only feel like you have a teaching role if you see a change. And I think >> takes action, yeah. >> And you can you can hack the whole system if you just show people that you'll take take initiative. >> 100% If you take I I mean that's what happened for me early on. I was just taking a lot of action and people were like they wanted to add me in the room. They wanted me at the table because I was willing to take action. Even though I was young and broke and struggling, they were like, hey, this guy's showing up. I would go to every conference that I could in kind of the social media
+
+## [03:00](https://www.youtube.com/watch?v=jin5DxwJRPE&t=180s)
+
+blogging world early on. And somehow get to the late night dinners at 2:00 a.m. with all the speakers and they were like, hey, why don't you come tag along, young guy, you know? You're bringing us a lot of joy at least, right? Even though you have no clue what you're doing. You can't offer anything else but joy. >> Yeah. But you're asking me some interesting questions that people don't. So yeah, I'm happy to talk about myself for another 20 minutes. >> Totally. >> And you get in the room, you get access, and you take action, people will want to keep supporting you. >> Totally. >> Because you're applying their teachings, and people like that. >> Makes them feel important. >> It does. It validates, oh, I know something about my you know, what I'm doing. And that's good. You want to keep helping this person grow. >> If you like this video and you're a business owner who wants to break through your current revenue ceiling, I just stole every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free. And since you're a business owner, appreciate you and uh enjoy.

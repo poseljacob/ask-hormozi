@@ -1,0 +1,34 @@
+---
+episode_id: "xGoUC4ObcnY"
+title: "\"We Really Suck at Getting People to Come to Our Website\""
+published: "2026-10-13"
+duration_seconds: 336
+episode_url: "https://www.youtube.com/watch?v=xGoUC4ObcnY"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "We Really Suck at Getting People to Come to Our Website"
+
+Video: [https://www.youtube.com/watch?v=xGoUC4ObcnY](https://www.youtube.com/watch?v=xGoUC4ObcnY)
+Published: 2026-10-13
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=xGoUC4ObcnY&t=0s)
+
+Hi. This is for tall people. Um, my name is Julie. I sell custom screen printed and embroidery embroidered custom merch to clubs, groups, and organizations through e-com. >> All right. >> Uh, we do 17.5 million revenue. I'd like to be I mean, I'd like to be at 100. I think a good first stop is 50, you know. >> Sure. >> Um, so what's stopping me is customer acquisition. >> Okay. >> A little background is we do all of the production in-house. So, we control production. About 20% >> You have a warehouse and all that? >> Yeah. >> Okay. >> In Kentucky. Um, let's see. About 80% of our capacity is taken up by a one big contract customer that we just get paid on the screen printing. 20% of the capacity is our own business. Our own business is about three times more profitable than the other. >> Okay. >> So, if we flipped we already have the capacity done. If we flipped from that contract customer to our customers, we would be a $50 million company today and our employees wouldn't know that anything had changed. >> Okay. >> And so, we really suck at getting people to come to our website. And we are exactly like our competitor like the contract customer we print for, their customers are our customers. >> Yeah. >> They're huge. We are not. So, my question is um >> [laughter] >> What do you do? >> Help me. Yeah, where do we start? I mean we have >> That's a great question. >> We have a we have a website, you know, and then we have outside sales people and they both bring in about the same
+
+## [01:30](https://www.youtube.com/watch?v=xGoUC4ObcnY&t=90s)
+
+amount of money. >> Okay. >> We want to scale the web because I can sell 24/7 across the country whereas >> Okay. >> the issue with outside sales. >> Okay. There's So, two things there. So, first one on the 80% what percentage of revenue is that? >> Uh, like 45%. >> Okay. So, it's it's material. >> Yeah, but it's we and it keeps our workflow steady for now. Yeah. >> Yeah, there's there's advantage to that as well. >> we'd like to have it all. >> Good. Yeah. So, uh what I'll tell you what I'm not going to say is don't kill your well. I don't think that's a good idea. Like we never stop a flow until we create another flow. And ideally we just don't stop flows, preferably. >> like to do, yeah. >> Great. So, what So, right now you're at full capacity because of this setup. >> No. We're >> Okay, how much capacity do you have left? >> About I'd say 25% right now. >> So, that 25% we have to demonstrate that we can double the other 20% of the business that's three times as profitable. So, we have that double that's sitting there, correct? Like you could double that side. Okay, got it. So, on the website now, magic question, what stops us from doing more? It was there, but >> Right now, I I feel like I might have answered a lot of my questions through that initial thing. I mean, more is one knowing we need to do more, two the manpower to do more. >> Okay. >> Um >> We'll solve one at a time. >> Yeah. >> So, we need to do more, so we're in agreement there. Um on the website, what does more require? >> Uh more ads is what I was going >> Okay, what stops you from making more ads? >> Uh manpower.
+
+## [03:00](https://www.youtube.com/watch?v=xGoUC4ObcnY&t=180s)
+
+>> Okay, got it. So, you need more creative is the issue. >> Yes. We we we film all that our own. I mean, there's a question if our they convert, but could they be better? I'm sure. Like are we doing the right thing? >> Okay, so it's not a spend issue. >> No. >> It's not an LTV to CAC issue. >> No. >> Okay, great. So, we just need more creative. >> Right. Maybe. >> Okay, this feels really solvable. Um okay, so I mean, how what's spend per day and how many pieces of creative are you making per day? >> Yeah, this is where I should go sit down. >> No, you're good. >> Spend So, let's just say for a month it's 25,000, so a little less than a thousand a day. I mean, we're running like 15 ads. >> Like a month? >> Yes, yeah. >> Got it. Yeah, so I mean, we just got to get to like 50 a week. And 50 week is not hard. Like it's it's like it's not hard to do 50 ads a week. Like you can it in like an hour and a half. Um and then you just have a couple editors. And given the size of your business, what are your margins right now? >> Uh about 20%. >> Okay, so you're at three or four million, whatever profit, somewhere in there. Yeah, so if you hire three editors and they cost $200,000 in total, it's going to not your life's not going to change. >> Sure. >> But your business could double. >> Yes. >> That feels worth it. >> It does. >> You want to do that? >> I do. >> Let's do that. >> And if there's anyone here who is looking to equip their business and come join [laughter] me, I'll do that. >> So, just as a side note, when you're looking for editors, I would look for organic people, not people necessarily
+
+## [04:30](https://www.youtube.com/watch?v=xGoUC4ObcnY&t=270s)
+
+who are kind of ad specialist, because organic and paid have more or less merged. Um and so your best piece of organic that get proven are going to be the ones that you're going to put more money behind anyways. Um the only real change that you'll probably add is maybe like a lower third banner that has a CTA on it onto an existing winning creative. Um or you can slice in a CTA at the end with like a freebie or some whatever your lead magnet is to make the make it all make sense. >> Thank you. >> Which means that you can take your editors, ramp up your organic, which will get you more leads, and then it literally take all that organic and make it paid. >> Too good. >> Cool. If you're not getting as many leads as you want and your business [music] is demand-constrained, meaning you could service more customers than you currently have, then this is for you. So, marketing is changing and I think ACQ tends to be on the bleeding edge of this stuff. We certainly spend the money to do it, but we also build custom software and we pay amazing vendors and very expensive people to figure out the system that we have right now and I want to share it with you kind of open kimono style. If you're not getting as many leads as you want, boy do I have the thing for you. Click below, book call, and hopefully I'll see you in Vegas.

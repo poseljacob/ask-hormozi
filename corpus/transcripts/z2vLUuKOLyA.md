@@ -1,6 +1,6 @@
 ---
 episode_id: "z2vLUuKOLyA"
-title: "Helping a Top Realtor Double Her Average Deal"
+title: "She Closed $21M Solo. Imagine With a Team."
 published: "2026-07-27"
 duration_seconds: 495
 episode_url: "https://www.youtube.com/watch?v=z2vLUuKOLyA"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Helping a Top Realtor Double Her Average Deal
+# She Closed $21M Solo. Imagine With a Team.
 
 Video: [https://www.youtube.com/watch?v=z2vLUuKOLyA](https://www.youtube.com/watch?v=z2vLUuKOLyA)
 Published: 2026-07-27

@@ -6,8 +6,8 @@ agents a skill for answering questions with video-level, timestamped sources.
 Installation builds only the local QMD index; it does not download video,
 audio, captions, or transcripts.
 
-The current corpus snapshot contains 2,039 videos, 2,039 readable transcripts,
-and 9,330 timestamped segments.
+The current corpus snapshot contains 3,966 videos, 3,966 readable transcripts,
+and 22,024 timestamped segments.
 
 ## What it does
 

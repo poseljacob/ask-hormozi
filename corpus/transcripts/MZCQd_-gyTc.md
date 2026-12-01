@@ -1,0 +1,30 @@
+---
+episode_id: "MZCQd_-gyTc"
+title: "If You Think Your Market Is Saturated, Watch This"
+published: "2026-09-15"
+duration_seconds: 251
+episode_url: "https://www.youtube.com/watch?v=MZCQd_-gyTc"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# If You Think Your Market Is Saturated, Watch This
+
+Video: [https://www.youtube.com/watch?v=MZCQd_-gyTc](https://www.youtube.com/watch?v=MZCQd_-gyTc)
+Published: 2026-09-15
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=MZCQd_-gyTc&t=0s)
+
+one. Um, in order for me to grow, I should do something different than I am right now. I should do something new. Now, to be clear, earlier I talked about products in terms of I should sell more products. This also applies from an advertising and acquisition perspective. So, it's saying, uh, you know, I'm I'm I'm doing outbound and to get customers and so I should start making content. Now, to be clear, I think the more people find out about your stuff in general, the better. But, in terms of a focus of the limited resources you have as a business owner, it is more uncomfortable to ask the question, what do I need to do to make this go up? What do I need to do to do more of the thing that is already working? Because more is the highest risk adjusted return move that you can make in a business. Why? Because there's so many things that you can do in a business that do not make you more money and the thing that you are doing is actually working. And so, it makes more sense to find ways like to do more rather than try to do different or new. And this concept is again counterintuitive. We think, okay, well, I'm doing this current level of thing and it I would encourage you to think with zeros when you think about more. So, when I say more, a lot of people think in terms of doubles. And it's normal to think in terms of doubles cuz it's very human. You're like, okay, well, if I work twice as hard or work twice the amount of hours, you can get there, right? And so, you actually don't take need any creativity. But, when you add a zero, you think an order of magnitude increase in terms of how much volume you need to do, you have to solve the problem differently. Now, maybe it means that you need to get hired 10 times the guys and that's fine. But, you also need to solve the problem differently. It's like, I wonder if I
+
+## [01:30](https://www.youtube.com/watch?v=MZCQd_-gyTc&t=90s)
+
+could cut a I could remove a step from this process. I wonder if I could, you know, this is where, um, it like maybe there's a there's a hook or a messaging change that needs to happen. Maybe there's a a step in the funnel or a step in the sales process that I can remove or maybe I can, um, I'm about to give the next counterintuitive one away. But, each of those, I would encourage you, before you do something new from an acquisition perspective and mind you, this is somebody who comes from like, I [ __ ] love selling [ __ ] right? I love building out sales motions, I love building out acquisition channels. I named the the acquisition.com. I like it. Um, but I've had to learn this the hard way, which is that whenever I want to do something new, I think to myself, is there a way that I could do this and not do something new, and have I truly exhausted more? And almost never in my life have I truly exhausted more to the scale that exists. So, I'll give you one little image for this to give you an idea. A lot of people think that they have saturated their existing channel of getting customers. All right, so they're like, "Well, I'm I'm running ads in my local area on, you know, PPC, Google PPC." And you're like, "Okay, fine. Um and then all of a sudden somebody else runs ads for their plumber you plumbing business in in local area, too." And they're like, "Oh my god, the pie is now cut in half." But it's such a fallacious way of thinking. It's It's incorrect because the amount of aggregate attention that exists in your area is the total pie. Right now, we're talking about one keyword strain or string on one specific platform as your way of getting customers. It's like, you're you're not You haven't You haven't cut the pie in half by having another competitor. You've got one crumb of a hundred crumbs, and that one crumb you're a 25%
+
+## [03:00](https://www.youtube.com/watch?v=MZCQd_-gyTc&t=180s)
+
+owner of that one crumb. The pie is gigantic. It's like we haven't done radio, we haven't done direct mail, we haven't done email, we haven't done outbound, we haven't done DMs, we haven't done um we haven't done making content, we haven't done making content on you know, SEO, we haven't done AEO, we haven't done content for Instagram, we haven't done content for Facebook or Meta, we haven't done content on YouTube, we haven't done content on TikTok, we haven't done content on school. Like, there's all these different platforms that exist. And so, you're running Google PPC and you're thinking, "Oh my god, I've saturated my market." It's like, bro, no one even knows you exist. You're inconsequential. The thing Your biggest Your biggest competitor is irrelevance. Is that no one knows who you are. And so, that is a counterintuitive solution is that when you get to those situations, normally your intuition is I should do something different, when the much more painful thing that is the correct answer is that you should do more. Um here's a really good one. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you and enjoy.

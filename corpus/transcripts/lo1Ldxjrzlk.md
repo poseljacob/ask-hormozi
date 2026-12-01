@@ -1,0 +1,30 @@
+---
+episode_id: "lo1Ldxjrzlk"
+title: "\"What Changes When You Own More of the Business?\""
+published: "2026-11-04"
+duration_seconds: 259
+episode_url: "https://www.youtube.com/watch?v=lo1Ldxjrzlk"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "What Changes When You Own More of the Business?"
+
+Video: [https://www.youtube.com/watch?v=lo1Ldxjrzlk](https://www.youtube.com/watch?v=lo1Ldxjrzlk)
+Published: 2026-11-04
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=lo1Ldxjrzlk&t=0s)
+
+You talked about how you're maybe moving more towards instead of minority investments into majority. How are you thinking about it now? >> Yeah, we're 100% in that in that camp. Our Um, and I it's you know, it's almost like uh it's almost like finding your price when you're selling a service, except in the deal world, and this is one thing that like if you really want to get into this world, like it is such a long game because if you think about like product market fit, you have the same concept that happens at like a holding company when you're investing, you have like deal fit. And so it's like what's my offer? But not to a customer, but to a to an entrepreneur, to a founder, to somebody trying to grow their business. And so it takes way longer to to have enough qualified candidates to even make the offer. And then it takes 90 days to even see if you can close the offer. And then from closing the offer, it takes another year or two to see if it was actually like worked out. So like your feedback cycles are so long that it's it's very painful as somebody who is an ex on whatever you want to call me, um, who's used to being able to like, "Hey, let's try this out." and in 30 days have it both spun up, tested, and have data. Like in 30 days we might be able to like talk to a couple entrepreneurs that we think are interesting. Um, and so anyhow, we have moved towards um bigger and bigger chunks of companies. Uh, right now we target 49% uh, with most of the deals. Uh, we just we just did a majority deal 2 months ago. Um, and so we're now doing both minority and majority and our minority slugs are bigger because it's the same thing where it's like it's the same work for us at
+
+## [01:30](https://www.youtube.com/watch?v=lo1Ldxjrzlk&t=90s)
+
+20% as it is at 51. In in some cases, weirdly enough, it's almost less work at majority because um I have fewer emotions to manage on the founder side because it's like, "Listen, I'm the one who's taking all the risk on now." And so this is what we're going to do rather than saying, "Hey, man, I think this is what we should do. What do you think?" And so I have way way it my speed of implementation on majority companies is so much faster. And like what I would like to do in the ne- This is why it takes years to do this, but like over the next two or three years, I'd love to show the difference between our minority holdings and our majority holdings of how much more profitable and how much faster we grew them to then make an even more compelling case of like I don't necessarily want to fully exit founders. That's not my intention. It's more like we have done this before. Like please like let me love you. Like let me let me just do what we already know how to do many times. >> Yeah. >> And that like I remember I had a conversation with one of our founders. This is one of the companies we actually ended up buying with majority of. Um we had like six phone calls to talk about a price change that I wanted to implement and we implemented the price change and we doubled profit. And it was big company already. >> Mhm. >> We doubled profit in 30 days and and like we increased the price and increased close rates. Like we call that a wonderful a wonderful thing cuz they were mispriced. Like like we we did a bunch of research. We saw all the competitors in the marketplace were We were like we're not even going high. I was like we're just going up to market which is I mean I love those opportunities. They're not always there, but like but it if it had been a majority holding, it would have
+
+## [03:00](https://www.youtube.com/watch?v=lo1Ldxjrzlk&t=180s)
+
+just been an email and be like this is what it needs to change to. Let the team know. Here's Here are the you know bullet points to talk to the sales director and he would just let him go. >> Yeah. Do you think before so when you had the 20% or so like I I think you we were talking about this already. It's like they weren't Not that they weren't taking it seriously. I mean maybe you just didn't have enough weight. >> a consultative relationship. And to be fair like it's not like we wield authority. Like I've I'm not really an authoritative person from that perspective. Like it's always soft influence. We've never taken a vote in any company ever. Like what cuz it's funny cuz during the jail process they're like well how many who gets I'm like dude we will literally never look at this contract again. Like I pride myself on the fact we've never taken a contract out after a deal. Um but it still feels a little different. Like no matter what anyone says like if you if you buy majority it just feels different. It's like here's the plan. Let me know if you have questions about it or like what do you think? >> Mhm. >> And I want feedback more than I want feedback. I don't want to sell someone on it. You know what I mean? And I think that's the >> You get to collaborate. >> Yeah, exactly. I can't give you every single SOP that would be ridiculous. It would be like this long. [music] But, these are the top five SOPs that we have used to scale that Leila actually put together for us cuz she's really been the one who operates the business. And [music] so, yeah. I don't know what's inside of it. But, um it's good So, we should check it out cuz Leila made it and she makes [music] good stuff. It's

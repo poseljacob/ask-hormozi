@@ -28,13 +28,13 @@ class CorpusContractTests(unittest.TestCase):
             if path.is_dir()
         }
 
-        self.assertEqual(catalog["episode_count"], 2_039)
-        self.assertEqual(coverage["episode_count"], 2_039)
-        self.assertEqual(coverage["captioned_count"], 2_039)
+        self.assertEqual(catalog["episode_count"], 3_966)
+        self.assertEqual(coverage["episode_count"], 3_966)
+        self.assertEqual(coverage["captioned_count"], 3_966)
         self.assertEqual(coverage["missing_english_count"], 0)
         self.assertEqual(coverage["failed_count"], 0)
-        self.assertEqual(manifest["episode_count"], 2_039)
-        self.assertEqual(manifest["transcribed_count"], 2_039)
+        self.assertEqual(manifest["episode_count"], 3_966)
+        self.assertEqual(manifest["transcribed_count"], 3_966)
         self.assertEqual(manifest["missing_caption_count"], 0)
         self.assertEqual(manifest["failed_count"], 0)
         self.assertEqual(catalog_ids, transcript_ids)

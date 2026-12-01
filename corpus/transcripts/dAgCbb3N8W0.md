@@ -1,0 +1,34 @@
+---
+episode_id: "dAgCbb3N8W0"
+title: "\"Is Running a Holding Company Really That Simple?\""
+published: "2026-11-04"
+duration_seconds: 291
+episode_url: "https://www.youtube.com/watch?v=dAgCbb3N8W0"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Is Running a Holding Company Really That Simple?"
+
+Video: [https://www.youtube.com/watch?v=dAgCbb3N8W0](https://www.youtube.com/watch?v=dAgCbb3N8W0)
+Published: 2026-11-04
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=dAgCbb3N8W0&t=0s)
+
+As if it's really easy to start a holding company, right? And and then it's like no, there's a lot that goes into it. I mean you have a portfolio of businesses, right? And maybe we can spend some time talking about how difficult it actually is to not only be creating content, which we'll talk about in a second, but running a holding company. It's it's not just oh, I'm going to hire operator and that's it, right? It's like much easier said than done. >> Yeah. Well, to to dial in on the the HoldCo side, um I mean we have it's tough if we if we try to pull apart media from the actual people but like I think we have like just just under 30 people who work at HoldCo, which is like a lot of people for a holding company. Um but we're really hands-on in terms of how we like add value to companies. So I think there's there's kind of two models, at least that I'm, you know, aware of or at least that we considered. One is the completely decentralized model, the Berkshire Hathaway model, which is delegation to the point of abdication, right? Like just like don't call me unless everything's burning and then still don't call me. Um and that's one model. Uh but part of the reason that we have basically the complete opposite model is that the deal flow that we have usually wants our help to grow. So we're definitely growth partners more than we are let's buy at a good price and hold it and just try and, you know, arbitrage the the value that we can get from the business and then reallocate capital at the holding company. And so um for us we're looking at is this company in our deal box? Do we really like the founders? Cuz a lot of times if you're buying company you kick the founders out and then you put it in an operator that you trust, etc. So like we have a lot of which actually makes it
+
+## [01:30](https://www.youtube.com/watch?v=dAgCbb3N8W0&t=90s)
+
+harder for us to do deals cuz there's so many reasons that we won't do a deal. Like we don't like the founders, they don't have a big enough vision, um we don't think the product's good enough long term, which means like we won't redo pre-product market fit. That's one of our big like that's why 3 million if anyone's curious like why 3 million in top line is kind of the minimum. Um and for us it's 3 million-ish but at least a million in EBITDA because unless you're there like usually it's you're still figuring stuff out. Like we want to have at least a basic product market fit. >> Yeah, there's that's here, right? Um And so we won't redo that and then we want it to be in a couple areas. For us it's usually consumer services or business services, which is either brick-and-mortar chains or national services like mortgage sales or something, right? And those are places where if we can see like an easy like 5x or something like that, that's usually what we will want to pick up. So if there's like a bunch of like it's kind of funny like the double-edged sword of you want a good business but you My My head of bizdev said he's like, "We want you to be very specifically incompetent." As in like incompetent in all the ways that we are excellent, okay? >> [laughter] >> And so it's like if someone's like, "Oh yeah, our sales process is horrible." Or like, "Man, we can't get enough demand gen, but we have like a huge LTV and we're really sticky on the back end." Like those are companies that we can come in and just murder. Yeah, I mean we just we just bought a 32-location teeth whitening chain. Um and I was so excited about this and then we went to the facility and the
+
+## [03:00](https://www.youtube.com/watch?v=dAgCbb3N8W0&t=180s)
+
+experience was fine in terms of the product, but the sales process that I went through was like I was like giddy. I was like, "Oh my god, there's so many things that we can do to improve this." And so we just rolled out our first level and we 5x LTV. >> Wow. >> In one rollout. And so this is 32 locations and I was like, "Great. Like we just created $50 million enterprise value. Like let's just roll the this out over the next 12 months to all 32." And I was like, "And that will be a W for the year." You know what I mean? Like one of the hardest parts about what we have is that you have this desire to have activity, right? It's like we have all cuz right now we get 3,000 companies a month that apply. So it's it's continued to grow. Um but we don't we don't necessarily make more money by doing more deals. And so it's way more about find And like the the hard part is sticking with the plan and not getting like eyes bigger than your stomach. And so anyways, that's that's been the the biggest challenge for us is like just being very selective about the deals that we know are the best deals for us, not necessarily just good deals. >> And you talk about the deal box, which is Warren Buffett's like you you you wait to swing, right? So what what do you think it is for your deal box? You kind of mentioned a couple things there. >> Yeah, so right now, and I think that over time we'll probably expand it as we bring in other like um like ex-operators. So, somebody you know, if someone's scaled and exited a business for like a hundred million plus in like software or something, then I'd be like, "Well, dude, just come into my deal flow and we'll make a deal that makes some sense for both of us. You don't have to spend three years building out this massive deal machine. I'll just partner with you on it and then we'll, you know, kick off at a different pod. But, for right now, our stuff has been focused on services uh just cuz like that's the world we just
+
+## [04:30](https://www.youtube.com/watch?v=dAgCbb3N8W0&t=270s)
+
+know really well. >> If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past a hundred million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to a hundred plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you and uh enjoy.

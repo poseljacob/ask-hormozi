@@ -1,0 +1,38 @@
+---
+episode_id: "9dA596ETxH8"
+title: "Why a Side Project Can't Beat a Focused Competitor"
+published: "2026-10-03"
+duration_seconds: 391
+episode_url: "https://www.youtube.com/watch?v=9dA596ETxH8"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# Why a Side Project Can't Beat a Focused Competitor
+
+Video: [https://www.youtube.com/watch?v=9dA596ETxH8](https://www.youtube.com/watch?v=9dA596ETxH8)
+Published: 2026-10-03
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=9dA596ETxH8&t=0s)
+
+All right, I got Jax McGee. What's up? >> Hey G. My name's Angelo. I sell pizza, so sauce, cheese, and pepperoni to humans. >> This is what we need to get on. >> Uh we do 4.2 a year, run about 30% margins. I'm going to be vulnerable here. I would like to be at W revenue. Can I skip that? Can I go down? >> Sure. So, what's stopping you? So, >> I'm kind of the cool kid back home. >> Okay. >> I'm as a leader. I don't work at my stores. I have full capacity. >> How many stores? >> Uh three. >> Okay. >> Three stores. So, I have I have great teams. Everything's in place. I have opportunity to scale, unlimited checkbook, all the things. >> Yes. >> During the process, when I bought my time back, I was like, what am I going to do to make the business money? >> Uh-huh. >> So, I built a tool, and I just And that's how I run my business. >> Uh-huh. >> So, other humans want the tool now. So, I was invited to a $350 million company. It was like, "Hey, what are you doing?" So, then I showed them. So, now other humans want the thing. So, it's Do I continue to do pizza? Or do I do the tool? Not the woman in the red dress. It's kind of like humans like the thing that I built in It's kind of cool. >> Yeah. Um What do you want to have happen with the tool? >> I want to I want to help people. The pain that I've went through, I want to help others with no expectation. The thing that I did to get to where I'm at is in an app. >> Mhm.
+
+## [01:30](https://www.youtube.com/watch?v=9dA596ETxH8&t=90s)
+
+Um What does it do? >> Uh Simply uh I actually essentially what you did with GymLaunch. >> Okay. It's like a CRM? >> Uh yeah. Um it's more of an operating system, yes. >> Yeah, like a pizza OS. >> Yeah, actually. Yeah. Yeah, there you go. Yep. Um Would you process payments through this? >> With Stripe, we could, yes. >> Okay. Um Well, would So, we got to go back to W revenue. >> Mhm. >> What do you want to have happen? >> What do I want to happen? >> Uh-huh. >> So, with the revenue in in pizza, I'd I'd just go buy 10 units when I get home and do the thing. So, over on this side, I'm just I just don't know what I don't know. >> Well, let's level up a a minute. So, what what do you want to have happen like business outcome-wise? >> Okay, for the new thing. >> For everything. Cuz there's multiple ways up the mountain. >> Mhm. >> So, you could option A, forget about the tool. >> Mhm. >> Uh and well, not forget about it. Just use the tool for yourself. >> Mhm. >> And just run your own stores and buy stores for nothing cuz pizza stores are very easy to buy for basically nothing and basically turn them around and then have a big chain of pizza stores. Your edge is that you have this operating system that no one else has. That becomes a very valuable and sellable business. For sure.
+
+## [03:00](https://www.youtube.com/watch?v=9dA596ETxH8&t=180s)
+
+>> Sure. >> Option one. That can That can get you a very big outcome. >> Mhm. >> Option two, you take your take your tool and uh >> [laughter] >> you take Pizza OS, right? Um and we build a different model around it. And so, there's a lot of other models you can have with a you know, SaaS tool like that that is uh CRM-slash-payment, you know, centric. >> Mhm. >> Um there's kind of a turnaround business where you can let all pizza stores start for free and they will process their pizza through your thing. And then, for people who are doing real revenue, you can say, "Hey, I can help you out." And then, you get a percentage of the revenue. That's a very light model that could still have tremendous enterprise value. That's called like option two. Um option three is that you do that. Um but the thing is is that you and then you just go full software, right? Uh You It's a very different life than you have now. So, you'd have to be prepared to like you're no longer a pizza guy, you are a software founder. >> It's what I feel like. And to answer your question, what what you did for all of us in this room, I feel joy knowing that I can do that for others. Right? So, that that does feel like the way I want to go. >> Okay. >> Pizza's kind of like >> Cool. >> Yeah. Uh leadership, influence, standards, hard work, paying ignorance tax. And I accidentally created a thing cuz nobody had it, so I just created it.
+
+## [04:30](https://www.youtube.com/watch?v=9dA596ETxH8&t=270s)
+
+And here we are, so. >> I think um I'm going to give you two things. So, one, I I think either opportunity could make you as much money as you want. Either way. You could have 100 pizza stores and make a lot of money that way, use your tool, or you use the tool and do some sort of call it franchise light, or you could franchise heavy it and use the tool. Either way, some version of B2B to that. What uh the second thing, so my my advice is that you'll win either way because winners win. And so, it's really what path up that on you want. You're going to get there either way. This thing one. Thing two is that the view's going to be the same. The view's going to be the same. And so, right now, Pizza School cuz you figured it out. You'll figure this one out, too. And a high enough level, you'll have a head of marketing, you'll have a head of sales, you'll have a head of head of IT, you'll have legal You'll have employees, sleeping with employees. Same It's the same everywhere. You're going to have the same five seven people who are going to report into you. And if you build it all the way up in either level, you're going to have the same caliber people reporting to you. And so, you're not you're not going to be in the pizza business. If you're in the pizza business, you're going to be in the people business. And if you're in the software business, you're not going to be in the software business, you're going to be in the people business. So, it's up to you which one you want to do. I think at the end they end up converging. So, I think right now it just looks different, and different's always fun. But at the end of the day, you could take both up the mountain. And it's an entirely a you choice. I think you'll win either way and given how it seems like you've outsourced the pizzas, I would say if you are going to pursue the other path to sell the stores. Because you need all your focus on it cuz the people who are going to try and compete against you are for sure going to be focused on.
+
+## [06:00](https://www.youtube.com/watch?v=9dA596ETxH8&t=360s)
+
+And I think out of respect to the competition, you should not expect that you're going to beat them with one arm tied behind your back. Very helpful. Rock and roll. Appreciate it. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free and since you're a business owner, appreciate you and enjoy.

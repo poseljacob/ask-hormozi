@@ -1,0 +1,30 @@
+---
+episode_id: "3lBY2aleXvc"
+title: "\"Is Passive Income Really Passive?\""
+published: "2026-11-13"
+duration_seconds: 254
+episode_url: "https://www.youtube.com/watch?v=3lBY2aleXvc"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Is Passive Income Really Passive?"
+
+Video: [https://www.youtube.com/watch?v=3lBY2aleXvc](https://www.youtube.com/watch?v=3lBY2aleXvc)
+Published: 2026-11-13
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=3lBY2aleXvc&t=0s)
+
+Passive to you means active to someone else. There's always someone who is active. It's less of a binary of active versus passive and it's a continuum. And so it's like where do you live on this continuum? Let's say this is all active and this is all passive. It's very rare that you have things that are purely here. Now, you can absolutely buy a dividend ETF and like the only thing that's not passive about that is making all the decision and doing all the research in order to do that and whatever work you did in order to get the money. But beyond that, yes, the dividends that you get from that would be passive. The thing is is that most people who see rich people assume that they have all of this passive money that's coming in. All the richest people that I know for sure have passive income, but they've got way more active income. Most people are trying to like get rich on passive when they're like make active income cool again. I'll I'll tell you a story. We own an advisory practice as part of acquisition.com, right? Which is where it's functionally like management consulting. We go, you know, we go in, we'll get a company, we help them grow. That's what we do, right? It's actually true custom work. It's not like courses and coaching or anything like that. It's like we actually have that Unfortunately, the internet space just like automatically assumes that that's what everything is. But like all the guys that I have are ex-Harvard, ex-MBAs, ex-McKinsey, ex-BCG, ex-Bain, like consultants, right? That work with big companies and that's because we can help companies grow. I work with some companies in a very, very, you know, acute format where I'll spend a day with call it like tennis founders and we'll go really deep on some of the strategies in their business. And they pay for that. And someone might see that and say, "Alex, why would you trade time for money?" Well, think about it like this. If I'm going to work no matter what, so
+
+## [01:30](https://www.youtube.com/watch?v=3lBY2aleXvc&t=90s)
+
+let's just say Monday through Friday I work 12 hours a day, 60-hour week. So, if I'm going to work Monday through Friday and I have something else that can make me more money for that time, why would I not do it? Because then I can turn around and take that active income and then say, "Hey, maybe I'm going to take some of that and trade it for some money over here." It's a little bit left. It's a little bit moving that way. And over time, you just increase the amount that you make per hour on the active side and then you have a percentage that goes on passive. But the thing is is that as you become more and more skilled, your active will proportionally increase. The TLDR is, people will spend 100 hours trying to make $100 a month passive when they could have just made $10,000 getting paid for their active time. That's a bad trade. And so, what everyone seems to forget is that the people with passive income often had massive income first. It's like going to the gym. You have to put in the active work in the gym for a very long period of time before eventually you can have a passive body. Meaning like, you can just work out one a week and more or less maintain your physique. But, it takes a long time to get there. And so, everybody trades their time for money. It's just about how much leverage you get, how much you get per hour in. And so, max out your active earning hours first until you have truly gotten all your passive to the point where it can pass your current lifestyle. But, the thing is is the vast majority of people that I've met who've made a tremendous amount of money usually have a period of time where they do the cocktails on the on the beach and then they come back and they say, "Yeah, that wasn't for me." To a person. Like, I'm talking like, I can't even think of one
+
+## [03:00](https://www.youtube.com/watch?v=3lBY2aleXvc&t=180s)
+
+off the top of my head that hasn't said that. It's just this myth. And the thing is is the myth keeps you poor because you make those trades. You spend 1,000 hours working so you can make $1,000 a month rather than taking the 1,000 hours and continuing to up-level your skills so you can trade those hours for higher dollars. So, I'll give you I'll give you a business example for you. And this is this is going to be a little bit a little bit more advanced, but bear with me. So, let's say that you've got the opportunity to have a $10 per month customer, okay? And that person's going to stay for 60 months, okay? Now, people would see this and say $10 a month, that means it's super low churn, this must be a very valuable business, blah blah blah blah blah. If you could get that same customer to pay $1,000 upfront for a lifetime deal, should you do it? Yes. Yes, $1,000 is worth more than $600. But, the thing is is that people obsess about this and forget about this. And they do this in their businesses and they do this with their time. If you like this video and you're business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million, into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here, and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you, and enjoy.

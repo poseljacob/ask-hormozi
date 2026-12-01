@@ -1,0 +1,34 @@
+---
+episode_id: "JDSU2VdwYfo"
+title: "\"Did the Price Break the Ads, or Did the Audience Change?\""
+published: "2026-10-30"
+duration_seconds: 295
+episode_url: "https://www.youtube.com/watch?v=JDSU2VdwYfo"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Did the Price Break the Ads, or Did the Audience Change?"
+
+Video: [https://www.youtube.com/watch?v=JDSU2VdwYfo](https://www.youtube.com/watch?v=JDSU2VdwYfo)
+Published: 2026-10-30
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=JDSU2VdwYfo&t=0s)
+
+Jesus Hernandez, my ads stopped working after I increased the price. I decreased it again, but they're not working anymore. What should I do? Should I start from zero? PS, I was able to quit my 9 to 5 and start doing what I love. Thanks to school and you, Alex. Thanks for everything. >> First off, glad to hear that. Secondly, sorry about the ads. What you are experiencing though, as a side note, is just a very common thing that occurs with lots of people where ads start working and then they stop working and they start working and then they stop working. It's I don't know. I wouldn't I wouldn't feel confident in saying that I don't know what the N was in terms of number of people who saw the site from your ads, if the price change had anything to do with the ads stopping working cuz you could have just as easily said to me, I was running ads, they were working, and then they stopped working, and you could have just not changed the price altogether because if you changed the price back and they still weren't working, then I would venture to say that the price wasn't the factor. And so it's more likely, in my opinion, I don't know if you make any content or anything like that, that Facebook probably starts by focusing on people who know who you are. And if you have a tiny little pool of people, then it'll quickly go through those people, you'll make your sales, and then it'll go to 1 degree removed. And when it goes to 1 degree removed, those people don't know you at all and they're less likely to convert. And so I think that this is going to probably be a repeated theme for a while for me, but the people that I'm seeing consistently outperform are the people who have two communities. They have the free community because it's very easy to convert people into free communities. I
+
+## [01:30](https://www.youtube.com/watch?v=JDSU2VdwYfo&t=90s)
+
+mean, you can just from a benchmark perspective, if you can get 20% or more to opt into the community, I think that's a good a good normal benchmark to shoot for me, meaning 1 in 5. And so whatever your cost per click is multiplied by 5, that's what your cost per new member is. And as a baseline metric from there, if you manually work the leads, which I encourage you to do, especially if you're newer, you can get about 10% of those people to buy the next thing. And so we talked about this a little bit last time, but I'll mention it again cuz I think it's important, is that I like to have three conversion mechanisms for the free to paid. All right? So, let's walk through those. So, inside of the free group, conversion mechanism number one is you offer an onboarding call. All right? That means that it's functionally a sales call, you lead them through the stuff, you show them what's going on. The second conversion mechanism is going to be you have five videos inside which are going to be the modules in your free course, oh sorry, your free community that's included. And that is basically structured like a video sales letter or webinar. The five things that you're going to show there is usually an origin story which shows the opportunity or what basically the big idea behind whatever the thing is that you do. Three three stories or case studies that are going to be different representative people that that dealt with a different obstacle that they had to overcome to show that it worked for them. All right? So, I use I like to think about this as myself, other people, and circumstances. Like there's the three big three big buckets. And then the fifth one is going to be your call to action which is explaining what the paid community is or what your next step is. All right? So, big picture, number one is you got your onboarding call, number two is you've got the people who uh go through the the the course and then
+
+## [03:00](https://www.youtube.com/watch?v=JDSU2VdwYfo&t=180s)
+
+self-book. And then the third is that I would hold one call per week into that free community where you add value, answer questions, and then you soft toss the CTA cuz you solve people's problems. Like for example, let's say I had a a paid school community on top of this that's for bigger business owners. If I said, hey, if you like this, I've got way more advanced stuff inside of my other school 2.0 community. And I think some of you guys would be like, that sounds awesome. And a good, you know, portion of you guys would decide to take that up. And if I do this every week, every week I'm going to have a handful of new people and a handful of people that'll take that CTA. So, that gives you three different ways to get people onto calls. If you wanted a fourth, you can DM people as a as a fourth way of doing it inside of school uh of the people who join. All right? And that gives you an authentic dialogue. I'd recommend not just immediately soliciting them. I'd try to recommend like take them out to dinner before you try and take them home uh if you know what I'm saying. And so, that's four different ways that you can monetize or at least get uh a high percentage of people who join free to join your paid thing. And so, I would just look at if I multiply my price per free group by 10, if that price allows me to make money with my paid community price, then this is a a viable model. And that's how I think about it. Especially if your community price that's paid uh is recurring, which obviously it is, if I can cover the entirety of that first nut from the first payment, then every payment after that is profit. If you're not getting as many leads as you want and your business is demand constrained, [music] meaning you could service more customers than you currently have, then this is for you. So marketing is changing [music] and I think ACQ tends to be on the bleeding
+
+## [04:30](https://www.youtube.com/watch?v=JDSU2VdwYfo&t=270s)
+
+edge of this stuff. We certainly spend the money uh to do it, but we also build custom software and we pay amazing vendors and very expensive people to figure out the system that we have right now and I want to share it with you kind of open kimono style. If you're not getting as many leads as you want, boy do I have the thing for you. Click below, book a call and uh hopefully I'll see you in Vegas.

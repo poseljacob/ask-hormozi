@@ -1,6 +1,6 @@
 ---
 episode_id: "5Roe19SyPEw"
-title: "Helping a Solar Company Lower Its Customer Acquisition Cost"
+title: "\"Which Ad Channel Should I Actually Master?\""
 published: "2026-07-27"
 duration_seconds: 237
 episode_url: "https://www.youtube.com/watch?v=5Roe19SyPEw"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Helping a Solar Company Lower Its Customer Acquisition Cost
+# "Which Ad Channel Should I Actually Master?"
 
 Video: [https://www.youtube.com/watch?v=5Roe19SyPEw](https://www.youtube.com/watch?v=5Roe19SyPEw)
 Published: 2026-07-27

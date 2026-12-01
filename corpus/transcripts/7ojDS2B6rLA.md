@@ -1,0 +1,38 @@
+---
+episode_id: "7ojDS2B6rLA"
+title: "Why a $1M Course Should Test Paid Ads Next"
+published: "2026-10-20"
+duration_seconds: 374
+episode_url: "https://www.youtube.com/watch?v=7ojDS2B6rLA"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# Why a $1M Course Should Test Paid Ads Next
+
+Video: [https://www.youtube.com/watch?v=7ojDS2B6rLA](https://www.youtube.com/watch?v=7ojDS2B6rLA)
+Published: 2026-10-20
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=7ojDS2B6rLA&t=0s)
+
+I sell online piano courses for $997. Online >> courses? >> Online piano courses. >> Piano, yeah. Got it. Okay. >> So, I have a tutorial channel on YouTube that links to a email chain and then sales page and webinar selling courses. >> Cool. Automated? What's that? The whole thing is automated? >> Yeah, yeah. >> Okay, got >> I'm at 1.4 million a year. I want to get to 3.6 million. >> Okay. >> And basically, I'm stuck at my long-form YouTube channel. I basically rank for almost all the learn piano for beginners type keywords. So, the last kind of 15 videos, even if a video does well, my total channel views and hence my total leads kind of stay the same. So, I tried doing this second piano prank street performer channel, >> Yeah. >> which did really well, but didn't convert for anything. Like >> Entertainment, not a lead. >> Yeah, entertainment. So, I'm like, okay, I've basically four options I'm debating. Number one, make really, really, really good content that's going to get less views cuz it's so in the weeds, but the people who are really into piano are going to like it. Uh >> You do like that that wouldn't translate into more sales? >> Yeah, if I like more trust, maybe. >> Okay. >> Um B, really get into a different platform like Instagram and ManyChat and really like nailing that platform. Uh C, learn how to run ads. Or D, really work on the conversion rate of my funnel and kind of shore that up. >> You might have a double in the conversion rate, but you're not going to have a 10x. So, in terms of thinking like thinking through it, um like you can you can like a couple of 10 20% lifts can get you a a double. Um which obviously that we can work with,
+
+## [01:30](https://www.youtube.com/watch?v=7ojDS2B6rLA&t=90s)
+
+but like if I mean, but if the goal is 3.6, then like yeah, you could do conversion rate. It's the lowest risk thing that you can do in the business. But after you do that, like you can only get to 100% and you can't, obviously. So, there's a handful of of levers that you know, that we can tweak um in terms of the tooling, the messaging, how the hooks for the VSLs, the webinar, all that kind of stuff. Um but the the 10x if you want that, um if I had to bet, I'm going to say this differently. If I had to bet which thing would double the business most likely, for sure Barcode would be running ads. >> Okay. >> For sure. Like I put all of my money on that one. If I had to like the lowest risk, highest likely thing. Because you already have an audience. You already know, like, and trust you. Many of them know to see your stuff on a regular basis. So, they might have explained this yesterday. Did you do the big circle, little dot? Okay. Okay. So, who here has an organic following as their primary way? Okay, I have to ask this question differently because if I So, if I say who here is an influencer, two of you will raise your hand. So, who generates leads by making content? Any hands? Okay, more hands. Great. So, this will apply to you. So, because of the because the algorithm has shifted from social media to interest media. Like everybody here knows, hopefully you should know that. That the whole like your follower count doesn't matter. Your subscriber count doesn't matter. Okay. So, when you make a piece of content,
+
+## [03:00](https://www.youtube.com/watch?v=7ojDS2B6rLA&t=180s)
+
+let's say that this is your this circle represents your How many subs you have? >> Uh a little over a million. >> Okay. So, you got a million subs here. When he makes a piece of content, let's say that this many people is how many people see it when he makes each video, right? Because not all million people are going to see every one of the videos. So, a very small percentage of that. Now, if we had a pin prick that we could put, which is the amount of people that see the call to action within those videos after retention curves take effect, and the ones that are heavier in promotion tend to do worse overall, not always, but in general. So, a very tiny little dot here. The benefit of ads is that ads not only reach the the of your million, but they also go every other person that's found interest in your stuff who's just a lurker. Which you probably have a 10 times bigger audience of people who have watched a video or two videos or three videos, but just never hit the sub button, right? And so like if I were to say like right now if everyone pulled out their phones and pulled up Instagram, not all of you necessarily would be subscribed or follow my Instagram. Many of you might consume that content and get displayed that content on your newsfeed or your discovery page because you watch it so the algorithm knows you're interested in it, so it keeps showing it to you. And so the benefit of that with ads, you get the effectiveness of this dot on a size pie this big because functionally the reason that
+
+## [04:30](https://www.youtube.com/watch?v=7ojDS2B6rLA&t=270s)
+
+content in general is is so viable is that it allows you to bring awareness to the brand at zero cost, right? Or functionally zero cost. And so I see the primary benefit is that like your conversion rate and your metrics on a funnel for everyone who's ever seen or consumed your stuff and gotten value from you will be disproportionate to anybody else that's running ads uh in that space who's doing it true cold. Now, once you break through here, there's an entirely different strategy that we'd have to employ. But if you were like, I just want to get from 1 4 to 3 6, that's what I would do. >> Got you. And then should I learn ads myself, hire an agency, or hire somebody in house? >> Um the my honest answer is I would just nuclear bomb it. Which is if I know that I have to do something, then I buy everything. So, I will buy a course, I'll watch free stuff, I'll get uh you know, an agency to do it, and my deal with agencies is to read my leads book. >> Yeah, yeah. >> Okay, the agency section. Yeah, I I like to I'll hire one, but I want to learn what they're doing, and that's the deal. And I'll pay more if I have to do that cuz that's all I want to do. And then once I have that cracked, then I just bought myself a money printing machine. >> Got you. Got you. Cool. Thank you so much. >> No, you got it. Thank you. If you're not getting as many leads as you want and your business [music] is demand constrained, meaning you could service more customers than you currently have, then this is for you. So, marketing is changing and I think ACQ tends to be on the bleeding edge of this stuff. We certainly spend the money to do it, but we also build custom software and we pay amazing vendors and very expensive people to figure out the system that we have right now and I want
+
+## [06:00](https://www.youtube.com/watch?v=7ojDS2B6rLA&t=360s)
+
+to share it with you kind of open kimono style. If you're not getting as many leads as you want, boy, do I have the [music] thing for you. Click below, book call and hopefully I'll see you in Vegas.

@@ -1,0 +1,34 @@
+---
+episode_id: "3lSrnGqR8eo"
+title: "\"Is My Bigger Business Costing Me the Better Opportunity?\""
+published: "2026-10-23"
+duration_seconds: 359
+episode_url: "https://www.youtube.com/watch?v=3lSrnGqR8eo"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Is My Bigger Business Costing Me the Better Opportunity?"
+
+Video: [https://www.youtube.com/watch?v=3lSrnGqR8eo](https://www.youtube.com/watch?v=3lSrnGqR8eo)
+Published: 2026-10-23
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=3lSrnGqR8eo&t=0s)
+
+I own a commercial construction company. Did 11 million this year. 10 last year. Um read the book Built to Sell. So, I started analyzing my company and I said, "Boy, I figured out that construction companies are not an easy asset to sell." Um that their enterprise value is based off of assets or backlog of work. >> Uh-huh. >> As a commercial contractor, I thought to myself, "Okay, well, how am I going to do that?" So, we started doing public works projects, bought some heavy equipment. Now, we have contracts that are for several years. At the same time with the clientele base that I had in the multi-family space, I started thinking about, "Okay, well, if I don't want to sell this company, if it's going to be that difficult, how do I get recurring revenue?" So, I started an elevator company. And uh >> All right. >> over the last 12 months, we did 3 million >> Yeah. >> to start and um >> It's a racket. Congrats. I have elevators. It's ridiculous. We can help you. >> So, uh if you were me, you know, with the two companies and the combined revenue, um what would you do next in order to go from 10 to 100? >> What's profit on 3 versus 11? >> 30% on the three. >> Mhm. >> 18% on the 11. >> Okay. So, you're making roughly double on the construction side, but cash flow sucks and it's a pain in the neck to take the money out of the business probably. I'm guessing. Um okay. So, it's a tough call cuz you already did it, right? You can't like not have the kid. It's already out there running around. Um >> That's what I had said. >> Yeah, you can't can't insert. It doesn't doesn't go back up, right? Um
+
+## [01:30](https://www.youtube.com/watch?v=3lSrnGqR8eo&t=90s)
+
+okay. So, I think it again, it depends on what you want to do. So, I think the elevator company totally could sell. Um if you wanted to sell that business, um >> I do. >> You're Are you splitting your time right now? >> Yes. >> Yeah. So, it might take $800,000 in profit on the construction side to get the two or three liters that you need to do it without you and then it would continue to exist. I do think the elevator is the better opportunity for the reasons that you already are aware of and it probably grew significantly faster than the other one did. >> Oh, yeah. >> Yeah. Um This isn't normally what I would say in this type of situation, but I'm just familiar with it. Um What timeline do you have? Like selling five, selling 10? >> Definitely 10. Um you know, if I could do it in five. >> Okay. You could sell in five. I mean, what's the growth rate on the elevator? >> Well, I mean year one, 3 million. >> Oh, year one, right, right. So, it's a straight-up elevator. Okay, sorry. >> Exactly. >> Straight to the penthouse. Um Okay. Uh I like So, there's the reasonable advice, which is, "Hey, hire the people and then let them continue to run the thing." And then I would say like what the quote Alex advice would be, which is super unreasonable. Um and I only give it because this is what
+
+## [03:00](https://www.youtube.com/watch?v=3lSrnGqR8eo&t=180s)
+
+I did. Um I burned things down. And so, if I can't exit it, so like you could exit the 11 now for way less than you think it's worth, right? I'd I would just be willing to exit it. I had six gyms and I fire sold them in 90 days. I made I made in total on six what I should have made on one. And then within 6 months I was doing a million a month on the next thing. And so, once it was like clear that this was a way better opportunity, like the orders of magnitude better, which I think you were in that situation right now. It's super niched. It's you've obviously got ins in terms of understanding how to work. It's already recurring. It is a racket. Uh a legal racket, but It is. No, it is. Um If you're willing to take a step back to like you will if you had if you're like, "I want to do this in 2 years." You'll like the break-even point on this is 2 years. Which is like if you got rid of the construction firm in the next 90 days and you said, "I don't care what the price is. I just want all the headache back." You will grow so much faster on the elevator side. Like it'll Like you did three while splitting your attention. If you had had full attention, you might be at eight. And so I tend to think only exclusively on opportunity cost. Um I don't normally give that advice cuz it's like it's just so hard for people to do. But I burn things down when I like am very clear that this is the next thing I'm going to do. Just cuz I know that my the opportunity cost of the time of just continuing to wind this down or get it ready for sale. I could make more than
+
+## [04:30](https://www.youtube.com/watch?v=3lSrnGqR8eo&t=270s)
+
+I'm going to make on that sale in this opportunity. So like let's say that a perfect a perfect exit for that business would be like $5 million or something, right? Based on the assets and the AR that you have coming. It's like for me to build another million dollars in recurring revenue in the elevator business, I can do that in a quarter. Which equals the enterprise value of the other thing. And so as long as you can get out of your head around like cuz everyone if you do this, everyone will tell you that you're crazy. Um everyone has told me that I was crazy every time I've done this. Um and that's why also none of them are wealthier than I am. And I just like like no one who is wealthier than me told me that. So as long as you're good with it and you can just stomach the fact that your wife's like, "You worked so hard on this." And your dad's like, "This is ridiculous. You All the blood, sweat, and tears." And all this stuff. And you're like, "I did this so I could learn all these skills and apply it here. It was not a waste cuz I was the asset." >> Thank you. Appreciate you. >> If you like this video and you're business owner who wants to break through your current revenue ceiling, I just sold every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free and since you're a business owner, appreciate you and enjoy.

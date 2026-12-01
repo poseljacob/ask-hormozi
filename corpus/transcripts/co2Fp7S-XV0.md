@@ -1,0 +1,34 @@
+---
+episode_id: "co2Fp7S-XV0"
+title: "\"Why Do Other People’s Opinions Control My Decisions?\""
+published: "2026-11-08"
+duration_seconds: 284
+episode_url: "https://www.youtube.com/watch?v=co2Fp7S-XV0"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Why Do Other People’s Opinions Control My Decisions?"
+
+Video: [https://www.youtube.com/watch?v=co2Fp7S-XV0](https://www.youtube.com/watch?v=co2Fp7S-XV0)
+Published: 2026-11-08
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=co2Fp7S-XV0&t=0s)
+
+The best thing that I ever did was not listen to other people's opinions about my life. They don't want the best version of you. They want the version of you who best serves them. And unfortunately, the closer people are to you, the more similarly they'll see themselves in you, and the more your success will make them feel bad about themselves. And I can promise you this from somebody who might be a little further. I have more people who root for me now that I've already won than people who rooted for me along the way. No one is doing as well as you think they're doing. So, by comparison, everyone is better off than they think. Because the cumulative median visually is probably three times higher than what the actual median is. And so, if you're like, "Oh, I'm average or slightly below average compared to the perceived median of society," you're probably way above average. And that's okay. And being above or below average doesn't even matter anyways, because you've got a lot of innings left. There's a lot of quarters left to play. And so, like, until the day you die, you still have hope, you still have a chance, you can still keep [music] moving forward. Whenever someone gives you your their opinion about what you should do with their your life, it's really them saying, "This is my preference of how I want to live my life." And I say, "Great. Live your life that way, and I'll live my life this way." Because me living my life has no effect on you. So, live your life the way you want to live it. And I don't want your life either. They state make those statements because [music] they feel uncomfortable. And so, they have to like release it, and so they say that to you to make themselves [music] feel better. And that's their problem, not yours. I
+
+## [01:30](https://www.youtube.com/watch?v=co2Fp7S-XV0&t=90s)
+
+think I've learned a lot of frames around not caring [music] about other people's opinions out of necessity. Because I was so crippled by the opinions of other people [music] for what felt like such a long time, that I always had to face my death in order to get myself to move. And so, I talk about death a lot because it has actually been one of the few things that actually motivates me to change my behavior. And so, when I had done all the things that I thought would impress other people, one, I realized that they didn't really care. And secondly, I realized that I deeply cared about how much I hated my life. When I was like, is this what winning feels like? Because if this is what winning is, then I don't want to play. By thinking I'd rather be dead than continue to play this game, I was forced to change the game I was playing. Which is like, well, what is the game that I would like to win at? Well, I'd like to win a game that >> [music] >> is by rules that I set out and they're things that I can control. And then, those people, because you break their mold of what they're supposed to be doing, and they might be miserable, too, but they are not willing to take the risk that you're willing to take because they care about other people's opinions more than you do because they haven't gone through that little journey that you just went through. [music] Fine. You do your way, they do it their way. I mean, I went from prodigal son, my father super proud of me, graduating Vanderbilt in 3 years, president of fraternity, vice president of powerlifting team, management consultant, to uh minimum wage employee. Like, that's a pretty significant drop in status. I have these frames because people will say whatever they want, but for me, that relative drop in status was a lot. I went from about as high status as you can get in a as a 22-year-old to about as low status as you can get. I remember having people be like, "So, did you go to college?" And I was like,
+
+## [03:00](https://www.youtube.com/watch?v=co2Fp7S-XV0&t=180s)
+
+"Yeah. I went to [music] college and I [ __ ] murdered it and I did everything." And the cuz the implied question is, why are you here? And so, that's what in the beginning hurt a ton. But then I just realized that they just didn't know. And they were asking genuinely. And all of my judgment around that was just my own problem. How I'm perceiving this question is affecting my mood to such a great degree. What if I applied this to every question? All these people are asking me things and I'm either getting offended or getting complimented, but the statement doesn't change. So, that sounds like a me problem. >> [music] >> And so, the more I started diving into things like that, the less bothered I became by other everyone else's opinion cuz they also have no context. Even if they did mean it as an insult. So, what? If they're saying, "Well, I'm better than you." I'd be like, "Yes, you are." A lot of even really successful people frame their success around trying to prove someone wrong, right? But when you try and create your entire [music] existence in opposition to someone, you actually give them complete control of your life. It means that because [music] of the things that this person has said, I will choose to change all of my behavior. Which basically means is the directives from that person >> [music] >> have commanded you to do whatever you do. And if you'd like to be a free person and want to be somebody who acts of their own volition, [music] then I choose to accept insults so that I can live my life rather than living in contrast to them and giving my control to the person who insulted me. I would That would mean I put me changing your mind above my goals, which I don't do. My goals are more important to me than changing your mind. If you like this video and you're business owner who wants to break through your current revenue ceiling, I just sold every lesson from scaling 10 businesses past
+
+## [04:30](https://www.youtube.com/watch?v=co2Fp7S-XV0&t=270s)
+
+10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free, and since you're business owner, I appreciate you and uh enjoy.

@@ -1,6 +1,6 @@
 ---
 episode_id: "xC3n9jmkaL4"
-title: "Trying to Be Perfect Will Kill You Faster"
+title: "The Anti-Optimization Movement Is Growing"
 published: "2026-07-27"
 duration_seconds: 318
 episode_url: "https://www.youtube.com/watch?v=xC3n9jmkaL4"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Trying to Be Perfect Will Kill You Faster
+# The Anti-Optimization Movement Is Growing
 
 Video: [https://www.youtube.com/watch?v=xC3n9jmkaL4](https://www.youtube.com/watch?v=xC3n9jmkaL4)
 Published: 2026-07-27

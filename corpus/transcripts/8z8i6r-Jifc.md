@@ -1,6 +1,6 @@
 ---
 episode_id: "8z8i6r-Jifc"
-title: "Easy Wins Are Forgettable. Hard Ones Change You"
+title: "Everything Is Hard and No One Cares"
 published: "2026-07-25"
 duration_seconds: 261
 episode_url: "https://www.youtube.com/watch?v=8z8i6r-Jifc"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Easy Wins Are Forgettable. Hard Ones Change You
+# Everything Is Hard and No One Cares
 
 Video: [https://www.youtube.com/watch?v=8z8i6r-Jifc](https://www.youtube.com/watch?v=8z8i6r-Jifc)
 Published: 2026-07-25

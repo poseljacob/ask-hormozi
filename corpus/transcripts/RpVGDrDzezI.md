@@ -1,0 +1,34 @@
+---
+episode_id: "RpVGDrDzezI"
+title: "\"How Big Do I Want to Grow This?\""
+published: "2026-10-26"
+duration_seconds: 326
+episode_url: "https://www.youtube.com/watch?v=RpVGDrDzezI"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "How Big Do I Want to Grow This?"
+
+Video: [https://www.youtube.com/watch?v=RpVGDrDzezI](https://www.youtube.com/watch?v=RpVGDrDzezI)
+Published: 2026-10-26
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=RpVGDrDzezI&t=0s)
+
+Hi Alex. >> Great good. Hello. >> I'm Mason Haley. I'm from North Dakota. Um I'm a dental practice owner. In 2023 I took the practice over. It was doing 1.2 million in revenue. Now it's doing 3 million. >> Amazing. >> Thank you. We've gone from 48 operatories. I've brought in an associate. I've cut myself out from 4 days to 3 days a week. >> Awesome. >> I came here and I thought I was going to come here and say I'm going to start this coaching set thing on my Thursdays, Fridays. Work hard. Pretty much got shut down everywhere that's >> Sounds about right. >> Yeah. And And I agree. And it's kind of a relief. >> We're on a lot We're aligned. That's great. >> Um what's stopping me from growing? I think that we could grow our eight-op practice to 4 million in revenue. >> you calling it? What op practice? >> Eight operatories or chairs, whatever. >> Sorry. It sounded different. Yeah. Okay. Keep going. >> Um I've just had shiny object syndrome. >> Yeah. >> It took a lot to go from 1.2 to 3. >> Yeah. >> Really, my question is I'm worried mostly what my kids think of me. My daughter's 3 years old. Um you know, sometimes I'll come home and she doesn't want to see me. >> Yeah. >> You know, cuz it's just it taxes It's taxing. It wears on me. And it's like >> how big do I want to grow? It's like that's whose opinions matter. My daughter, my son. He's 6 months. And it's like I want to get this right now. >> Yeah. >> But on the flip side, the person I respect most is my dad who was the same way. I mean, he worked came from nothing built >> Yeah. >> his you know >> You're saying your kid doesn't want to see you or you don't want to see your kid? >> I mean, I shouldn't say she doesn't want to see me, but it's like it's guilt.
+
+## [01:30](https://www.youtube.com/watch?v=RpVGDrDzezI&t=90s)
+
+It's It feels like that. >> guilt. She doesn't feel guilt. >> Probably. >> Right. Yeah. Yeah. Okay. So, you feel guilty, which means that you broke a rule that you made for yourself. Okay. Um okay. So, why don't we ask an and question rather than an or question? What would it take for for to hit your income goal and spend your time that you want to with your kids. >> Right. I think bringing on an additional associate >> Okay. >> would be >> What's your profit margin on three? >> We're bringing 1 million, a little bit over actually. >> Okay. What's the associate cost? >> 300,000 a year. >> Okay. If you give up a third of your income and how much of your time does that buy back? >> 30 hours a week. >> Okay, so three the three days that you're that working in the chair, right? >> Right. >> Okay. So, if you don't have to work in the chair anymore and you make 700,000 a year with the extra time of not being in the chair, do you think you can make the 300 up? That's question one. >> Yes. >> Okay. If you then are back to a million because we hired the person and then you got the extra 300K in would you be able to now that you don't have to be in the chair spend the amount of time that you want to to not feel guilty with your kids? >> Yes. >> Okay. >> The The thing that The thing that scares me is when I start out, a lot of the team left, essentially the whole team. >> Yeah.
+
+## [03:00](https://www.youtube.com/watch?v=RpVGDrDzezI&t=180s)
+
+>> Having to rebuild it. We're in rural North Dakota. I do implants, third molar extractions, things that a general dentist I mean they they're not going to replace it totally, but you already answered that by saying the income's going to go down. Um >> Yeah. >> Yeah, that's the thing that >> to go up and then the whole journey of entrepreneurship is with the time that I bought back, can I make more than it cost me to replace it? >> Right. >> That's the game. >> Right. >> So, can I give you a really tactical thing to do? >> Absolutely. >> So, one thing not to worry about and one thing to worry about a lot. So, the thing not to worry about is um I forgot, but I'll have the other one for you, which is >> [laughter] >> which is the thing to worry about. Uh sorry, the thing not to worry about is your ability to get other dentists. Because there's a beautiful thing called you can just spend more money to get them. Which means you can have relocation bonuses, signing bonuses, you can have kickers, you can do profit shares. There's a million ways to structure it to get them to come here. As long as the business makes money, you'll be able to attract talent. Also, I think there's a great narrative around like what kind of family did you want to start? Do you want to be in North Dakota? Blah blah blah blah blah. So, I think that's thing one. So, I wouldn't worry about that as the reason to not be willing to be with your kids. >> Right. >> The thing two worry about is that I would like you to draw a line in the sand. Let's just call it the guilt line. Where you say that if I spend this amount of time with my kids, I will not allow myself to feel guilty. Whatever that number is, you'll know what that number is, not me. And then you you make it a priority, meaning you do that first. And so, I'll tell you a story, which is um my
+
+## [04:30](https://www.youtube.com/watch?v=RpVGDrDzezI&t=270s)
+
+dad back in the day, so he was a single dad, he uh wanted to drop me off from school and he wanted to pick me up. And so, he did that my whole life. And he made the decision that he would make less money and be off at 2:00 every day. He was a doctor. >> Right. >> And so, he told me my whole life, he's like, "All these people tell me, 'Alex, guy, you could be making more money.'" But he's like, "But then I wouldn't see you. And why would I want to make more money so that when I'm 80, and I'll never see like that I wouldn't even you wouldn't even have known me." >> Right. >> So, I think >> Yeah, that's awesome advice. Appreciate it. >> I got you. I appreciate you. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you and enjoy.

@@ -1,6 +1,6 @@
 ---
 episode_id: "HlK_MeYWKEs"
-title: "He Sold $125M in Real Estate After I Fired Him"
+title: "He Sold $125M in Real Estate After I Told Him To Quit"
 published: "2026-06-02"
 duration_seconds: 898
 episode_url: "https://www.youtube.com/watch?v=HlK_MeYWKEs"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# He Sold $125M in Real Estate After I Fired Him
+# He Sold $125M in Real Estate After I Told Him To Quit
 
 Video: [https://www.youtube.com/watch?v=HlK_MeYWKEs](https://www.youtube.com/watch?v=HlK_MeYWKEs)
 Published: 2026-06-02

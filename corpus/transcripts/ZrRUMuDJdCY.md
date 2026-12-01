@@ -1,0 +1,38 @@
+---
+episode_id: "ZrRUMuDJdCY"
+title: "Why $30M in Revenue Still Feels Unprofitable"
+published: "2026-10-10"
+duration_seconds: 372
+episode_url: "https://www.youtube.com/watch?v=ZrRUMuDJdCY"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# Why $30M in Revenue Still Feels Unprofitable
+
+Video: [https://www.youtube.com/watch?v=ZrRUMuDJdCY](https://www.youtube.com/watch?v=ZrRUMuDJdCY)
+Published: 2026-10-10
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=ZrRUMuDJdCY&t=0s)
+
+My name is Lorien and I sell personal finance courses and coaching to women. >> For women? >> Pardon? >> For women? >> For women. >> Ah. >> With a plus sign at the end. >> the guys. They don't need to save money. >> they can learn from someone else. >> I'm messing with you. >> Um uh so we do 30 million in revenue. >> Badass. >> Thank you. I would like to be at I don't know revenue, which comes to my question. >> All right. >> Um and what is stopping me is our CAC to LTV ratio. >> Okay. >> CAC is too high. Got the team working on volume right now. Um LTV is too low. >> Okay. >> And AOV is too low on our front end. >> Okay. >> think it's actually a cash flow >> Maybe. >> cash restraint potentially, but I'm a little I'm a little confused on where like exactly to go to work. >> Okay. How do you acquire customers right now? >> Uh primarily Meta. >> So it's all paid ads? >> Okay. So all paid ads and you're running to what? >> A webinar. Okay, webinar. >> Okay. Are you Are you have a low-ticket offer for the webinar? >> Before >> charging like something as like a self-liquidating offer on the front? >> Free webinar. No. Never done a self-liquidating offer. >> Okay. So free webinar on the front end. You have a $2,000 offer. Okay. Then what? >> $2,000 or 12-month payment plan for $200 a month, which is why our AOV is like $900. >> Got it. >> Um and then acquisition cost like 1,500 >> Uh-huh. >> on the client and then we have a back end >> Okay. >> that's 10K, has a 7%
+
+## [01:30](https://www.youtube.com/watch?v=ZrRUMuDJdCY&t=90s)
+
+um upgrade rate. Yeah, it's low. Outsourced sales team right now. >> That's the >> And um so LTV's like 2,400. >> Yeah. That's the problem. >> Yes. >> [laughter] >> That's why I'm here. >> ascension Yeah, I know. Your ascension rate is too low. Um you will probably have to bring the sales team in-house if you want to really fix it. It's very hard to to influence the team. You'll want the ascension to be integrated into the onboarding. >> Mhm. >> And so, you sell the $2,000 thing, you have your onboarding call. The onboarding call, the finish of the onboarding call is they set their goal-setting call with what would become a setter. >> Mhm. >> Uh and then that setter sets for a closer. So, they actually get three calls. So, they have webinar, buy, they have an actual onboarding call cuz you want them like you want to make sure you deliver. >> One-on-one or that's a group call? >> One-on-one. You can do Well, you can start with uh uh um um >> Group? >> You can start with group and then you will make more money if you go to one-on-one. It is more ops, but like we actually did this and I have a video that breaks down everything that you need to know. >> Yeah, I've seen it. >> Okay, yeah, yeah. And so, uh one-on-one is better, but if you're going to start, start with the the group. And their way of getting off the call, like saying like, "Okay, you're dismissed." is that you show me that you have confirmed your booking with your next call. So, that way you have 100% through through line to the next. Now, they're customers, so they're going to show up. The goal-setting call basically sits um for who he like, "What's your goal? Cool. What's the Basically, just do another
+
+## [03:00](https://www.youtube.com/watch?v=ZrRUMuDJdCY&t=180s)
+
+sales call again and then you push people into the ones who can afford it that makes sense uh into a closed call with uh basically an invitation to join something that has more help or work associated. >> Yes. Okay, great. >> You'll probably need to get third-party financing in place. >> Oh. >> Yeah, on front end. >> on for the for the sales calls. >> Yeah, and and front end. Like you should definitely have some BNPL options. So, buy now, pay later. You should probably have a few. >> Okay. We have them on the back end, we don't have them on the front end. >> Yeah. Um Also, with the webinar, uh I would recommend split testing the first 5 minutes. So, retest two or three different intros and look at LTV. >> Yeah. >> Um that uh will make you money. Um but the biggest issue is that you're you're upselling 7%. Like you need to be at You want to be at at least 25 uh and you should shoot for 50. >> Okay. Okay, so just one more question. As I'm that's like a longer term solution, right? That's going to take time >> to bring the sales team in house and really optimize that process. >> Why does it have to be long-term? >> Just the time it'll take to find a sales leader and recruit and like shift leads from the >> You need to hire one person. Really good sales director, and then you hire six recruiting firms that do sales and say, "I need 10 guys from each of you." And you can get a 60-person team in four like 2 weeks. >> Okay. Okay. >> We just added 40 guys in 2 weeks to one of our companies. We just paid a bunch of like if if we're doing that kind of volume, we're just going to go to somebody who has a big network of people they they're that's
+
+## [04:30](https://www.youtube.com/watch?v=ZrRUMuDJdCY&t=270s)
+
+their full-time business recruiting sales guys. So it's like great, these are requirements. Go get them. >> Yeah. >> And I'm willing to pay for the speed. So if it's And you can also negotiate if you're doing multiple like the same of multiple. So it's like, "Hey, normally it you know, it's 10 grand per per head, but I'm going to buy 20 from you. So I'll do it for five." >> Okay. >> You pay 100 grand all of a sudden you have a department. >> Okay, cool. So an action on that immediately and then while we're doing the recruiting and getting that person up to speed, >> [laughter] >> just keep spending basically as much as we can afford to spend on the front end to keep like lead flow coming into the back end. >> Realistically, if you spend less, you will typically ROAS will increase, typically. Um YouTube's not that way though, kind of random. Um the more you spend, the more profitable it gets, so it's wild. Yeah, it's the Anyways. Um but all that's to say um I like if you have a cash flow issue right now or like, you know, it's like it's self-inflicted. Like you can just spend less um and improve the improve the returns, but your [clears throat] CAC is appropriate. $1,500 to acquire a customer in that space. Yeah, it's like you're not going to like you're you're not going to get below 1,000. Yeah. and so this is a back-end issue. Like you just have to increase the ascension rate and that's it. If you like this video and you're business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a
+
+## [06:00](https://www.youtube.com/watch?v=ZrRUMuDJdCY&t=360s)
+
+completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're business owner, I appreciate you and enjoy.

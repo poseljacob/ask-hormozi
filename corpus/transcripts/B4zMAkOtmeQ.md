@@ -1,0 +1,34 @@
+---
+episode_id: "B4zMAkOtmeQ"
+title: "You Hired a C-Suite Leader. Why Are You Setting Their Priorities?"
+published: "2026-11-24"
+duration_seconds: 288
+episode_url: "https://www.youtube.com/watch?v=B4zMAkOtmeQ"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# You Hired a C-Suite Leader. Why Are You Setting Their Priorities?
+
+Video: [https://www.youtube.com/watch?v=B4zMAkOtmeQ](https://www.youtube.com/watch?v=B4zMAkOtmeQ)
+Published: 2026-11-24
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=B4zMAkOtmeQ&t=0s)
+
+what is taking the most of your time that someone who you can hire who's very good can do. And so I think the biggest thing that happens like as you as you move up the kind of entrepreneurial food chain is your your level of talent that you can attract and the level of mediocrity that you repel just gets more and more extreme. And so like the quality of this team compared to the quality of like the gym launch chain is like night and day and that's no disrespect to the gym launch chain but it's like this team's just way better. It's not even close. Like we have probably six or seven employees that make over a million dollars a year. Um it's just a different caliber of of people and like and to be fair at that level like you can demand a lot, you know. Um and so like if if I'm bringing in who's somebody's going to be a C suite who's going to run this whole function I shouldn't tell you how to do anything. Like you should know how to do everything. You should be bringing things I don't know to the table to make this function better. If I have to be giving directives on like what the next thing is or I have to like re-prioritize your like you're not you're not a C suite. You're barely a director if I have to do that. Um and so it's really it's people who who are exceptional. It's just that it's it's one of the I think it's it's one of the realest things of like your tolerant your your beliefs about what's possible. One of the biggest ones that changes as you kind of go up is what what you believe good talent looks like. Cuz like I mean I've said this before but like when I had my gym I remember hiring my first $50,000 a year employee and I was like and that was when 50 grand used to mean something. Um I hired my first $50,000 employee and I was like holy this is what talent looks like. Um and then I hired my first $75,000 employee and I was like oh my
+
+## [01:30](https://www.youtube.com/watch?v=B4zMAkOtmeQ&t=90s)
+
+god 50's nothing like this is the right person. Then I hired my first six figure employee. I was like 100 grand a year. I was like this guy better cure cancer. Um and then and then I hired my first $250,000 a year and I was like oh my god this is like night and day like completely different level of talent. Then I was $500,000 a year and then first million dollar and then first multi and so like at every level there's just you're just like holy there's just so like the level of intelligence, the level of work ethic, the level of experience. And I would say past call past probably a million dollars a year, you're basically bringing on people who also have departments. So it's like if I bring someone in who's a C level and up, they have two, three, four people from the past companies they've worked with that that love them, know them, and they bring teams with them. And so and you want that because they've worked at all these companies, they'll cherry pick the absolute savages. And so they like so if someone were to like say, hey like let's say I was back on like the employee market, if someone said, hey Alex, can you basically stand up the the revenue generating function of this business, I wouldn't go there. I'd be like, well I'll come, but I want to bring six six people with me like cuz like for us to do the level of stuff that we want to do like I already know who I need. And so that's what that's what it looks like at the higher like the higher up you go is they just bring more and more people with them um because they already have the infrastructure and the network and the Rolodex. They just bring them in. So they that's how they can come in with like fully built almost like solutions to whatever the problem is. Like I need you to stand up the whole finance function for this you know these three entities. Um and they're like, well I have two controllers that I'll I'll I'll
+
+## [03:00](https://www.youtube.com/watch?v=B4zMAkOtmeQ&t=180s)
+
+tap and I already know what system we're going to use and I already have the playbooks built out. So it's like they can stand it up so much faster and our input is like nothing. And so you can judge the level of the talent. Like the easiest way to know is how general is my are my directives uh to the person. So someone can just say, hey Alex, you can just build out acquisition for this business. And I would say sure. If I'm talking to somebody underneath I'd be like, hey I need you to build out an email campaign. I need you to build out a paid ads campaign. And they'll be like, well what platform should I start on? I'd be like, I think you should start on Meta. Right? So it's like I have to keep going down. If I go down to like maybe a a manager or director level it's like, okay this is the campaign. This is the angle that we want to look at. This is kind of the copy hooks. Like I have to go even lower. And if it's like a copywriter at the lowest level I'm just like, okay this is the grade level we're writing at. This is the tone for the length like I have to go all the way down. And so you can tell how advanced someone is by how much how many directives you have to give and the level of the direction you're giving someone. Which is is a great piece of feedback, which is like I shouldn't be telling you this, man. Because a lot of times people are like, hey, I want a promotion, and you're like, that's fine. like, but that means that all these things that I'm currently doing for you, I shouldn't have to do. Like if I'm if I'm having the tough conversations with your team because you're not able to do them, you're not a leader. Right? And so it's it's like cuz half of especially as people go up in the leadership chain, so much of it is just uh being able to lead. Um which it has many skills underneath of that word. I
+
+## [04:30](https://www.youtube.com/watch?v=B4zMAkOtmeQ&t=270s)
+
+can't give you every single SOP. That would be ridiculous. It would be like this long. But these are the top five SOPs that we have used to scale, that Layla actually [music] put together for us cuz she's really been the one who operates the business. And so yeah, I don't know what's inside of it, but um it's [music] good so you should check it out cuz Layla made it and she makes good stuff. It's free.

@@ -1,0 +1,30 @@
+---
+episode_id: "_yDc8pmAzHc"
+title: "\"Why Does Real Life Feel Harder to Navigate Than School?\""
+published: "2026-11-06"
+duration_seconds: 259
+episode_url: "https://www.youtube.com/watch?v=_yDc8pmAzHc"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Why Does Real Life Feel Harder to Navigate Than School?"
+
+Video: [https://www.youtube.com/watch?v=_yDc8pmAzHc](https://www.youtube.com/watch?v=_yDc8pmAzHc)
+Published: 2026-11-06
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=_yDc8pmAzHc&t=0s)
+
+If I had you sign a contract right now to be a you the guarantee that you'd be a millionaire in 10 years, but you couldn't make any real money between now and then, would you sign it? Every person I've asked says yes. And so, maybe if you are listening to this and you're nodding your head saying, "Okay, if I'm 30, I'm a millionaire. Yeah, that sounds like a great deal." By the way, that's like.00 whatever 1%. Like, no one is. But, if that's you, a lot of stuff takes much longer. And the problem is that when you're 20, you've only been an adult for like 3 seconds. And so, the thing is that 3 seconds feels like a very long time. But, I have this belief that older people are more patient not because they're actually more patient. It's just because your perception of time speeds up. I can be more patient than a 5-year-old because for me, 1 year is not 20% of my life. So, my perception of time shrinks. I might have the same patience as a 5-year-old. It's just that more time passes. And so, if you are younger, then you have to just understand that your perception of time will speed up. And so, you will be able to exhibit patience. You'll keep being able to do something else in the meantime because the meantime will pass faster. And so, you have to over index on it when you're starting. I mean, I've got guys on my team who are like, "Hey, what's my next career move?" And they're like 30 days into their job. And I'm like, give it a second. Like, you still suck. Like, you went from suck to proficient. Like, you're not great yet. Calm down. The real world's very different from school, which you've already If you're watching my stuff, you already kind of have an idea about that. But, I want to give you the more of a behavioral definition around it. Is that
+
+## [01:30](https://www.youtube.com/watch?v=_yDc8pmAzHc&t=90s)
+
+with school, you have very clear directions and a clear outcome with a clear timeline, and you get a grade immediately. So, that's kind of like with the real world of feedback loop, right? And sometimes it's pop quiz same day next day you get the the feedback loop. Or even, you get you finish the quiz, you go outside, and then you're like, "Hey, what'd you answer for six?" And you're like, "Oh, [ __ ] I got it wrong." Or whatever, right? But, the thing is that the real world is completely opposite of that. And so, the the thing is that beginners are paralyzed to make a decision because they assume the real world works like school and only has one right answer. But, reality is that there are many right answers with only one wrong answer, which is doing nothing. And that's the answer that most people pick. So, I was talking to Neil Patel, who's a friend of mine, and he just made this this big tweet about this, but he and I had a conversation about it earlier. He has two friends. One who's a public CEO, founded a company, took it public. He's got another friend who founded a company, took it public, took it back private, and then now only does private deals. The guy who does public and made all of his money public is like, you got to go public. And the other guy who took his company public and it was a big mess and then took it back again is actually richer than the guy who made his company public. Both those guys are billionaires. And both gave advice. And they had differing advice. And so, I don't see it as one is right or wrong. It's that there are many right paths, but only one thing will prevent you from achieving all of it, which is the only thing I'm trying to conquer in this video is getting you to not do the one wrong path, which is fear. Fear of not making it work, fear of of other people's disapproval who don't matter anyways, that you aren't cool anymore, or because you don't show up to social
+
+## [03:00](https://www.youtube.com/watch?v=_yDc8pmAzHc&t=180s)
+
+events, or because you don't blow money on stuff that doesn't matter anymore, or you're not wearing the brands that they think you're cool. Is all of that worth you for the rest of your life having the crushing feeling of mediocrity knowing you could do more? And I say and I can describe this because I've lived it. It's why I say it. I'm not saying that that stuff's not going to happen. It absolutely will happen. And it might even be worse than you imagine. But you will not die. And if you use the frame, does me losing all of these relationships and having more time increase the likelihood that I get to my goal or decrease the likelihood that I get to my goal? All of a sudden, when you use the goal frame of the best version of you, all of a sudden it starts to it starts to make things a lot clearer. It's like, no, me going to this bachelor party does not increase the likelihood that I hit my goals. And I'm not saying that you have to to make that sacrifice every time. But the thing is is you're making a sacrifice either way. You're either sacrificing your goals or you're sacrificing that relationship. If you like this video and you're a owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free. And since your business owner appreciates you and enjoy.

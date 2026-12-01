@@ -1,0 +1,34 @@
+---
+episode_id: "9LihnfcpCxM"
+title: "How to Scale a Personal Brand"
+published: "2026-10-23"
+duration_seconds: 312
+episode_url: "https://www.youtube.com/watch?v=9LihnfcpCxM"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# How to Scale a Personal Brand
+
+Video: [https://www.youtube.com/watch?v=9LihnfcpCxM](https://www.youtube.com/watch?v=9LihnfcpCxM)
+Published: 2026-10-23
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=9LihnfcpCxM&t=0s)
+
+You mentioned that it's something like 20-30% of the businesses coming to you that make content in some way. >> Yeah. >> Do you think that those businesses cuz a lot of people talk about creator, creator economy. Are they better than those that don't grow and have content as part of their workflow? >> Really interesting question. Um I think it's a it's a double-edged sword. >> Mhm. >> So, what makes them great also makes them risky. So, they will typically have very low cost to acquire customers because it's organic and so it's just >> some yeah, it's some star or whatever. I'll call it a star, right? Um who's who's good on camera, who's good in whatever format they they advertise in. Um so they acquire customers cheaply. Uh the other pro is that typically if someone starts with an organic audience, they really care about product because being a creator like your media is a product in a way and so they have the right perspective on like this has to be really good or I'm going to lose my reputation because the whole an organic brand is built on reputation. And so I think they're more obsessive about product. So I think that's a huge plus. The The downsides for the business obviously is that they have massive key man risk. So now I think where where you get really smart about it is if you can gain enough influence where you can develop an affiliate network of businesses like somebody who's done really really well is Derek from Derek More Plates More Dates, uh the fitness guy. Um he has I think an affiliate base of 4 or 5,000 affiliates that promote his fitness products. And so he's become such an authority that people are willing to say, "Well, I don't want to remake what he's made. I'll just promote his stuff." And I think he has a good, you know, a good program there. And so he is he's paying down his key man risk by getting larger
+
+## [01:30](https://www.youtube.com/watch?v=9LihnfcpCxM&t=90s)
+
+and larger percentage of the business. And so I think the the way to really scale an organic creator business is you launch it with the personal brand. >> Mhm. >> And then over time you backfill with other faces that you have to approve and that's a key part. You have to approve that are on brand with your values and your message and are authentic to the product that you have and are attracting the audiences that you want to go after. And then they over time become bigger than you. And you kind of like Homer Simpson into the into the bushes. >> Yeah, you receive the sword. >> Yeah, exactly. And you receive into the bushes until eventually people associate you with the brand, but the brand outgrows you. >> It's fascinating because well, two questions immediately come to mind. The first is on key man risk, is this what you and Leila have? Are you thinking about bringing a roster of folks that you solely took for the faces of even the content side of your business? >> So, two answers. First, we're not planning on selling acquisition and on any time horizon that's useful. Um and so, I like I see Elon as key man to SpaceX and Tesla. Yeah. And so what? If you have the desire to exit a business, then key man risk becomes a problem. If you want to go public or you want to hold, it's really who cares. And so, it's kind of a who cares issue. Um that being said, the second answer is uh yes because I do like having fewer single points of failure in general. So, despite the fact that I don't think we necessarily would need it, I still like to build businesses that way in general. And we have plans for what we're going to do over the next probably 12 24 months and beyond to build out ACQ's brand.
+
+## [03:00](https://www.youtube.com/watch?v=9LihnfcpCxM&t=180s)
+
+>> Makes sense. Yeah, the second question I had related to that was when I look at creation space who've successfully executed on this, it's actually very minimal. >> Yeah, I can tell you one who I look at. >> Who? >> Dave Ramsey. >> Mhm. Yeah. >> So, >> He's brought on George. He's brought on other people under him. >> He's got Rachel, who's his daughter. But like, he's got Rachel. Um he's got John. Um he's got um Drew. Yeah. He's got nine, I think, channels for example just on YouTube that are associated with the primary. And what's interesting is that they basically run the same playbook. >> Mhm. >> Um it's daily calling show and clips and full episodes basically are are the channel. And so, they clip each episode into like four, five, 10-minute clips. Uh and they put each of those out. So, that's like that gives them tons of good like mid-length clips. They get the one full episodes and then short clips get taken and become shorts. I studied Ramsey a lot. >> Mhm. >> Um one because I like Dave, but secondly because the amount of creators that get quote creator burnout >> Mhm. is really high. >> Yeah. >> Um or we're talking like Shelby Church, right? She's kind of shifted to I would say a sustainable content model, right? But it's it doesn't really acquire new viewership anymore. Like you only care about a vlog if you care about the person. >> Yeah, it's your maintaining or some creators were originally on YouTube, now they shift to podcast. >> Right. >> Yeah. >> And it's because it's a quote easier format, but it doesn't really grow the audience. It just kind of like maintains the audience that you have. And again, to be clear, nothing wrong with that. But >> look at somebody like Dave and I think
+
+## [04:30](https://www.youtube.com/watch?v=9LihnfcpCxM&t=270s)
+
+he's been making content for 40 years. Like there's something to be learned from that. >> If you're not getting as many leads as you want and your business is demand constrained, [music] meaning you could service more customers than you currently have, then this is for you. So marketing is changing and [music] I think ACQ tends to be on the bleeding edge of this stuff. We certainly spend the money to do it, but we also build [music] custom software and we pay amazing vendors and very expensive people to figure out the system that we have right now and I want to share it with you kind of open kimono style. If you're not getting as many leads as you want, boy, do I have the thing for you. Click below, book call and uh hopefully I'll see you in Vegas.

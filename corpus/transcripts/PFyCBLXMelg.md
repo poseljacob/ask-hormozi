@@ -1,0 +1,34 @@
+---
+episode_id: "PFyCBLXMelg"
+title: "\"Why Does Every New Business Look Easier?\""
+published: "2026-11-17"
+duration_seconds: 326
+episode_url: "https://www.youtube.com/watch?v=PFyCBLXMelg"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Why Does Every New Business Look Easier?"
+
+Video: [https://www.youtube.com/watch?v=PFyCBLXMelg](https://www.youtube.com/watch?v=PFyCBLXMelg)
+Published: 2026-11-17
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=PFyCBLXMelg&t=0s)
+
+So, let's start with uninformed optimism. Who here has seen this? This is stages of change, stages of transition. Anyone seen this this chart before? Okay, cool. Not a lot of you. Perfect. So, there are five steps. And I remember the first time I saw this, it like it changed my life. Whenever you're analyzing something new, who here has had a buddy tell you about something that they're doing and they're making a lot of money doing it and then you immediately feel shitty about what you're doing and then think, "I should get out of my opportunity vehicle, go over here and do what they're doing." Who has felt that? Thank you. Everyone has. The reason is because we're at step one, which is uninformed optimism. You don't know enough about what they're saying. They're just giving you the highlights. They're giving you the Instagram reel. They're not giving you the real. Yeah. Once you decide to get out of your little vehicle and then go over there, then you tell your buddy, you're like, "Hey, why am I not making money?" He's like, "Oh, well, there's like a hundred other [ __ ] steps that I didn't talk to you about in the beginning, but like and it's actually nearly impossible and I got really lucky that one time. Um and and now all of a sudden it looks like all the people at your old job are making more money than you. Uh but yeah, let's keep doing it." So, you move to step stage two, which is informed pessimism. You are now aware of the [ __ ] that is involved to make the money that you want in this new thing. Now you think, "Okay, this is probably the worst part." But then time elapses and it's still shitty and you still haven't made money yet. It blows more now because you have
+
+## [01:30](https://www.youtube.com/watch?v=PFyCBLXMelg&t=90s)
+
+invested more time and still have zero. So, your actual output to time is lowering, which is why it's so painful. Which is where people get into the crisis of meaning. "Why the [ __ ] am I doing this? What does money even matter anyways? You know what? I'd be happier if I just spent more time with my kids." You change your goal because you encounter difficulty. And so, what happens most times is that people then crash and burn. I'm going to skip one forward and then I'm going to come back because I want the visual to work the way I want. Um ah, [ __ ] it. Okay. So, if you're at the crisis of meaning, this is where most people offshoot. What happens here where that that fourth dot there on the bottom if I were to cross it out and write uninformed optimism again, that's what most of you do. You find about something cool. Informed pessimism, oh [ __ ] it's way harder than I thought. Uninformed optimism, I'll try something else. And then you do it again and again and again. And the difference between video games and real life where you you face the boss and you can't pass the level until you beat the boss is that when you die in the video game, you restart a few seconds later. In the game of entrepreneurship, you start years later. This is why people don't progress. They keep fighting the same boss. They can't learn the same [ __ ] lesson. They keep losing. And I'm saying this because some of you, I heard at Yogaland and I know that that's representative of other people here, you keep fighting the same boss and the
+
+## [03:00](https://www.youtube.com/watch?v=PFyCBLXMelg&t=180s)
+
+boss is being able to stick with it. Is getting through in different charts on this, the crisis of meaning is also called the valley of despair. Is getting through. From there, you get into informed optimism. You figure out that little thing like, ah, I had to do this one thing and then this started working and then, you know what, I found out I could clean the list through this tool I found on the internet cuz I joined this forum and they started doing that and then all of a sudden my pickup rates tripled. Right? Or my response rates tripled. Or my throughput on my website went up. Whatever it is, right? And so, you have to get through that piece. Then you get to informed optimism and then number six, you achieve. And then, all your friends are like, yo, what are you doing? You're like, oh, I got this thing. And then all of them come, right? That is where most people start something new over and over and over again and they don't learn the lesson. And so, this is what their life looks like. Over and over and over and over again. Who here has more than one business in the last 24 months? Be honest. Thank you for being honest. I appreciate it. First thing, it's normal. I had nine businesses and I was broke. So, I say this with the pain of experience. I'm not saying this to to be on a pulpit. I'm saying it cuz the faster you can get through it, the faster you will start making money. You have to beat the boss. Everyone thinks the grass is greener, but the other side still lined with [ __ ] So, like that's why the grass is so great.
+
+## [04:30](https://www.youtube.com/watch?v=PFyCBLXMelg&t=270s)
+
+There's [ __ ] everywhere. I have a CFO who's been with us for a long time. She went through all of our exits last year. She's probably almost 60. And she has a saying. She's like, "It's all shit." Doesn't matter what business it is, they all got [ __ ] She's southern. And uh Suzanne's awesome. But, it just always reminds me of this is that there's always [ __ ] And whenever we're starting something new, we encounter something that we didn't know before and we're like, "Oh, this makes this shittier." And then we think, well, are we going to jump out? No. Well, this is new information. Great. We're more informed. Fantastic. So, that is the thing number one that is keeping you poor, under uninformed optimism. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling road map that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you and uh enjoy.

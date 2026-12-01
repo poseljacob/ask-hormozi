@@ -1,6 +1,6 @@
 ---
 episode_id: "Qtwx3yrns00"
-title: "Why Winning the Lottery Would Have Ruined Me"
+title: "Would You Actually Want to Win the Lottery?"
 published: "2026-07-24"
 duration_seconds: 314
 episode_url: "https://www.youtube.com/watch?v=Qtwx3yrns00"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Why Winning the Lottery Would Have Ruined Me
+# Would You Actually Want to Win the Lottery?
 
 Video: [https://www.youtube.com/watch?v=Qtwx3yrns00](https://www.youtube.com/watch?v=Qtwx3yrns00)
 Published: 2026-07-24

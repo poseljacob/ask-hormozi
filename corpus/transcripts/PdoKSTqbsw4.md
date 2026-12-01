@@ -1,0 +1,34 @@
+---
+episode_id: "PdoKSTqbsw4"
+title: "At 21, He Makes $600K a Month. His Ads Are the Ceiling."
+published: "2026-10-04"
+duration_seconds: 352
+episode_url: "https://www.youtube.com/watch?v=PdoKSTqbsw4"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# At 21, He Makes $600K a Month. His Ads Are the Ceiling.
+
+Video: [https://www.youtube.com/watch?v=PdoKSTqbsw4](https://www.youtube.com/watch?v=PdoKSTqbsw4)
+Published: 2026-10-04
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=PdoKSTqbsw4&t=0s)
+
+Hi Alex, my name is Arthur. I'm 21 years old and me and my wife are currently running a VSL funnel >> Yeah. >> selling a subscription program on the love relationship niche. >> Okay. >> And it's regenerating around like 600,000 per month in revenue. >> Super cool. >> 3:2:1 ratio. >> Great. >> And our goal is to make a million dollar per month. >> Sure. >> However, we are only using Facebook ads and the revenue tends to fluctuate a lot on a daily basis. >> Yeah. >> And when we put a lot of money on the CPAs goes up like a lot. >> Yeah. >> So my question is on three key points. The first, how would you solve this to make like the result as consistent as possible. Second, how can we scale from the 500k [snorts] 600k to 1 million per month. And third, what is the difference between the mindset between someone who makes a million dollar per month versus someone who makes a 500k? >> So rather I'm going to put a pin in the mindset thing for a second. Um So big thing number one is that most people underestimate wildly underestimate how much more creative and how how much better the creative needs to be to continue to scale. And so where's my Old Spice? Right? The the level of So that that ad campaign So you mean the Old Spice ad which is like one of the legendary ads of all time. Um
+
+## [01:30](https://www.youtube.com/watch?v=PdoKSTqbsw4&t=90s)
+
+That ad was so good that it converted everyone. And so I just see it as very much you have the levels of awareness. Uh Eugene Schwartz talks about this in breakthrough advertising in terms of what types of hooks you're using. And so at the at the highest level you have unaware people. Then you have problem aware. You have solution aware. You have product aware. And then you have most aware which is typically your your your your most recent customers, right? And so when we think about scaling ads, we write hooks to those different audiences. And so if you run and where's my uh so you guys do your uh reactivation campaign to uh home services. So you just go to most aware people and you just make them an offer. So they don't have to educate them on what home services are. They don't need to explain why it increased the value of your house. They just make an offer, period. And that's their advertising. But the issue there is that that doesn't work at all for anyone who doesn't already know who this person is. And so that's the kind of equal opposite extremes where on this level there's just a hilarious ad and when you're doing at the top level it's based on curiosity and entertainment. A level below that when you're uh when you're at pain based, if you've ever seen the ads that are like do you have trouble sleeping at night? Do you pee six times a day, you know, whatever like whatever the thing is? Is that they that hook could lead you to ashwagandha root, it could also lead you to a sleep program, it could also lead you to orthotics. Like it's so broad but it starts with the pain. Now solution aware is what you might not have known about ashwagandha compared to compared to these orthotics is that
+
+## [03:00](https://www.youtube.com/watch?v=PdoKSTqbsw4&t=180s)
+
+ashwagandha blah blah blah. So now you're comparing things, right? And so you the hooks are based on the audience that you're going after. And the quality of the creative itself. So those will be the two variables which typically most people need to make significantly more creative to expand your ads. So like many people here who run ads have this artificial limit that you guys have hit. Who here has run ads and is like I'm good up to here and after that I can't. Right. The difference between here and here is just the quality of creative. Number two, CRO, so conversion rate optimization. And so you have a VSL funnel, this is what I would test in order. The first two things is I would test you probably already tested the headline on the on the VSL funnel a bunch. But have you tested the first five minutes of the VSL? It will give you one of the biggest lifts in conversion rates. Basically just slice out the first 5 minutes, reintroduce it tighter, package it, put some more proof up front, make sure they know they're in the right place, and run two, three, four, five variants. You will be able to see 20%, 30% lifts to cost to acquire, or decreases, rather, in CAC just from running the actual VSL, slicing out the front end, and then testing the intro. Um the last piece is that you're in a bidding war. And so, these things, these first two things, will get you lower CAC. That's what this is, right? Better creative, CRO that lowers the cost to acquire customers. The other one, the back end, is increasing how much you can spend.
+
+## [04:30](https://www.youtube.com/watch?v=PdoKSTqbsw4&t=270s)
+
+Right? And so, do you have a back end for the VSL that you have? You do. >> I have two upsells. One is 97, and the other one is 67. >> Yeah, it's a phone team, though. You you're doing low-ticket upsells. You need a high-ticket upsell. >> Okay. >> Yeah, you need like a $5,000, $10,000 And so, the big difference between people like who can get, you know, and the and the number of 600k versus a million doesn't really matter. It's more about uh just more. >> [laughter] >> Fundamentally. So, whenever you add phones, you always can get a double or triple in terms of LTV. And so, it's just like, when do you pull that lever? And so, you got to here on 600,000, you might be able to get to 2 million a month just from doing these two things. Does that make sense? If you're not getting as many leads as you want in your business is demand constrained, [music] meaning you could service more customers than you currently have, then this is for you. So, marketing is changing, and [music] I think ACQ tends to be on the bleeding edge of this stuff. We certainly spend the money to do it, but we also build custom software, and we pay amazing vendors and very expensive people to figure out the system that we have right now, and I want to share it with you kind of open kimono style. If you're not getting as many leads as you want, boy, do I have the thing for you. Click below, book call, and hopefully I'll I you in Vegas.

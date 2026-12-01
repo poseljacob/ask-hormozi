@@ -1,0 +1,30 @@
+---
+episode_id: "xRWRGPTsEAk"
+title: "\"What Is Blocking the Team’s Work?\""
+published: "2026-11-15"
+duration_seconds: 233
+episode_url: "https://www.youtube.com/watch?v=xRWRGPTsEAk"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "What Is Blocking the Team’s Work?"
+
+Video: [https://www.youtube.com/watch?v=xRWRGPTsEAk](https://www.youtube.com/watch?v=xRWRGPTsEAk)
+Published: 2026-11-15
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=xRWRGPTsEAk&t=0s)
+
+There's five reasons that someone is not doing what you want them to do. And this is super helpful for these hard conversations. And I usually draw a diamond here, but I'll just do it visually. Here's the condition. Someone hasn't done what you want them to do. Reason number one, they didn't know that you wanted them to do it. So, you didn't communicate it clearly, or you didn't do it in a written fashion, whatever it was, there was a miscommunication, they didn't know that you wanted them to do it. Okay, now let's say they knew that you wanted them to do it. The second reason is they didn't know how to do it. If they didn't know how to do it, then it means that they need to be trained on the steps in order to recreate that thing. Now, once you train them, if they know that you want to do it, and they know how to do it, then they might not have know when you wanted to do it, which means you needed to add a deadline or a timeline with the thing that you asked them to do. So, it's like, "Oh, I knew that. I just didn't know you needed it by Tuesday." Okay, great. So, we're working our way around. The fourth reason that someone won't do it is because they know that you wanted them to do it, they knew how to do it, and they knew when you wanted them to it, but they just didn't want to do it. So, they weren't motivated. And with motivation, obviously a massive topic, a lot of it comes down to the rewards cycles and punishment cycles associated with the work that they do. And so, it's how can I incentivize them incentivize them properly, and not necessarily monetarily. You can incentivize someone by praise, and by giving them kudos. You want to know something that really incentivizes people? Freedom and reinvesting in them. If you want your team to love you, give them autonomy, and invest in them. If you do that, they're like, "Holy cow, I get so much investment in these people." Basically, what you want is you want reciprocity to still be like, if the only reason someone does something is for the paycheck, you are going to miss out on the vast majority of human
+
+## [01:30](https://www.youtube.com/watch?v=xRWRGPTsEAk&t=90s)
+
+effort, which is discretionary effort. So, let's say it takes this much effort to not get fired. Someone usually has 10 times that amount of effort available to them that they put to their hobbies, they put to their other things, they put to their shower time, they put to music, or whatever else, but they're not putting it to their role and reinvesting in it. But if you invest in them, and you try and up-level their skill set either as a human being or as a professional or both, then they become more valuable in your business. And I think about this way, it's like, "Well, what if I invest in them and they leave? Well, it's what if you don't and they stay? So, that's the fourth reason. So, they know that you want to do it, they know how to do it, they know when they want it done by, and they're motivated to do it. Well, why why still are they haven't done it? They have something blocking them. And so, an easy analogy here is I could have the best chef in the world in the most amazing kitchen, and I would say, "Hey, make me an omelet." And if he knows how to make an omelet, and he knows and he would knows I want it right now in front of me, and he's motivated to do it because he's on television, but he's like, "I don't have eggs." There's nothing he He's not going to an egg out, right? There's nothing he's going to do. And I'll tell you a real-world example of this. So, my media team uh was spending a lot of So, we have a big office, and we built a huge a bunch of studio stuff, invested almost a million dollars into this building just on the media side to make it awesome for them. But, a lot of the guys were spending their time at home editing stuff. And I was like, "Dude, what the hell?" I was like, "I think we've made this a pretty sweet place. Like, why not?" You know what it was? The bandwidth on upload speed was low at the office. And so, their houses were higher or faster upload speeds, and so it was it was making them way less efficient, which kudos to them for being
+
+## [03:00](https://www.youtube.com/watch?v=xRWRGPTsEAk&t=180s)
+
+more efficient by being at home, but then I was like, "Okay, well, this is obviously a constraint." And so, then we spent 120 grand to get Google Fiber drilled through the floor, not through the floor, like from the road to get brought into the building, and now we've upload speeds of 1.2 gigs a second. And so, now we're way faster than they were at home, and guess what? The media team's here. And so, that was the thing that was blocking them. And so, here's the cool thing about this framework is that if you have a hard conversation with somebody, or you perceive be a hard conversation cuz they're not doing something that you want them to do, you can say, "I think there's five reasons that someone doesn't do it. Let's walk through them together." And that way you can attack the reason rather than the person. I can't give you every single SOP, that would be ridiculous, it would be like this long, but these are the top five SOPs that we have used to scale, that Leila [music] actually put together for us cuz she's really been the one who operates the business. And so, yeah, I don't know what's inside of it, but [music] um it's good So, you should check it out cuz Leila made it, and she makes good stuff. It's free.

@@ -1,0 +1,30 @@
+---
+episode_id: "puSHvGEhy84"
+title: "\"Are You Waiting for a Better Plan Instead of Starting?\""
+published: "2026-11-06"
+duration_seconds: 237
+episode_url: "https://www.youtube.com/watch?v=puSHvGEhy84"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Are You Waiting for a Better Plan Instead of Starting?"
+
+Video: [https://www.youtube.com/watch?v=puSHvGEhy84](https://www.youtube.com/watch?v=puSHvGEhy84)
+Published: 2026-11-06
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=puSHvGEhy84&t=0s)
+
+Cuz you only need three things to win. You can write this down. The balls to start, the brains to learn, and the heart to never quit. And the good news is you already have all three. You're just not using them. Because fundamentally, if you found somebody and they started and they continued to get better and they never stopped, they would win. Just think about it from fundamental basics. Like if I said, "Okay, think of a person who only did one thing and all they did to give their entire life to is doing that one thing and getting better and better at that thing." And they did it for 50 years. Do you think that person would not be incredibly successful? Of course they would be. Then why aren't you doing it? The problem is it's never been easier to start a business. It's also never been easier to do nothing at all. And this is what I mean by your distractions are the things that are getting in your way, preventing you from doing the things you already know you should be doing but aren't. Right now, if I were to say, "Hey, go get in shape. What do you need to do?" What you want to say is, "Oh, I'm going to go do some research to find the best program and to find the best diet." But if I just said, "No, no, no, you can't look. Make a guess." What would you say? You'd probably like, "Well, I need probably like go to the gym, probably do some weights, probably do some cardio, move a little bit." Or to say, "Do you want to stay at the same weight? Do you want to stay at the same cardio pace? Or do you want to move those up over time?" You'd probably say, "I want to move those up over time." Like, "Okay." And then food-wise, like, "Do you want to probably eat more protein and eat less shit?" You'd probably like, "Yeah." Like, "Well, why don't we just start there?" Most of the things you need to do, you already know what to do and you delay doing them by under the guise of having a better plan. But the reality is that your plan is always going to change as soon as you get new information. And so, the point is to start, period, and learn. And it's giving yourself permission to have the humility to start a role that you know
+
+## [01:30](https://www.youtube.com/watch?v=puSHvGEhy84&t=90s)
+
+is not going to be your end game because you just see it as one tile on the painting that's going to become the version of you that you want. It's like, "I got to start at this corner. I'm going to paint this corner up because I know that this cornerstone of experience in door-to-door or cold calling or media buying, whatever, is going to be something that I can build my whole career off of. There are maybe trillions of dollars, but at least hundreds of billions of dollars that are being made and dedicated every day to getting you to do nothing. It's not a fair fight. I want to be clear. It's not a fair fight and they're winning. And so, I love this from from Andy Frisella. He said, "Personal excellence is the ultimate rebellion." And so, I think like, you want to be a [ __ ] rebel, be excellent and do it for you. Like, you want to stick it to the man now? Just be great. Fundamentally, the point of entertainment is to get someone to pay attention to it. That's all entertainment does is pay attention to me, right? And so, that means that you're not paying attention to the thing that matters more to you in the long term. And so, every dollar, every minute of attention you pay to entertainment, whether that's porn, alcohol, going out to clubs, uh all of social media in general, motivation porn, if you will, all of that is you not doing what you need to do to get to where you want to go. You just have to be able to do things without seeing an immediate reward. Like, if there's one meta skill that that overshadows all of this, it's your ability to delay gratification. It's to delay a moment of reward.
+
+## [03:00](https://www.youtube.com/watch?v=puSHvGEhy84&t=180s)
+
+That's it. Like, that's all you have to do. And in the beginning, you just have to be able to do it long enough that you get one reward. And that reward is typically outsized in its strength. And then, that will reinforce you sticking with it. Because the people who do work really, really hard, it's not like they're made of different flesh and blood than you. It just means that they had a short period at some point where they said, "I'm going to shut everything else off and I'm going to go all in on this." And then, when they do get that first feedback loop, like, "Holy [ __ ] I made my first sale. Holy [ __ ] I I got my first lead from from ads. Holy [ __ ] I got my first, you know, 100 followers." Whatever it is. It doesn't matter. Like, you have some feedback loop for whatever it is that you're trying to go after that then encourages you to do more. And you're like, "Oh, this could work." And then, as soon as that turns on, you can get obsessed with it. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling road map that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you and uh enjoy.

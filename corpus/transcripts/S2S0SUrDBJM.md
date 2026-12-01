@@ -1,0 +1,30 @@
+---
+episode_id: "S2S0SUrDBJM"
+title: "\"Does This Hire Raise the Team Bar?\""
+published: "2026-11-15"
+duration_seconds: 254
+episode_url: "https://www.youtube.com/watch?v=S2S0SUrDBJM"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# "Does This Hire Raise the Team Bar?"
+
+Video: [https://www.youtube.com/watch?v=S2S0SUrDBJM](https://www.youtube.com/watch?v=S2S0SUrDBJM)
+Published: 2026-11-15
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=S2S0SUrDBJM&t=0s)
+
+Whenever you're hiring, make sure that the person raises the average bar. And so this is this is what I stole from Bezos. This is not mine. But it's such a I love decision-making frameworks. Because one of the hardest questions I get asked on a repeated basis is I don't know who to hire, right? Or I don't know what good for this role looks like. And so I'll give you two filters for that hiring process. Number one is during the hiring process, am I learning more from them than they're learning from me? Now, if you take three interviews, guess what? You might have just three bad candidates. Just like if you take three sales calls and you might not close any of the three, it doesn't mean that you should change anything. It might just mean that you got on the phone with three bad customers. And just as likely, three bad candidates. So, you want to talk to 10 or 20 candidates. And then what happens is if you talk to 20 candidates, you'll very quickly see who are the people who really know their stuff and who doesn't. And so I look for the quantity and quality of metrics that they discuss about their position in terms of how they influence success. And so it's how do you define success? And then what are the things that you will do, what are the actions you take that will influence or increase the likelihood that this successful event occurs? And so if someone can't describe to me, this sounds very basic, in what ways do your actions contribute to this outcome? Now, if you want to the 201 version, this is for leadership and up, you say how does that outcome drive outcomes in the larger business? If they can't connect those dots, guess what? They probably won't connect them in your business, either. Now, once you have an idea of Okay, I've
+
+## [01:30](https://www.youtube.com/watch?v=S2S0SUrDBJM&t=90s)
+
+talked to 20 people. I There's, you know, three of them actually seem like they knew their stuff. They gave me good quantitative qualitative metrics. They could tie their behaviors to the outcomes they want and they could track that outcome to the overall business. Okay, now I just ask the question, of the people that I'm considering, which of them raises the bar of the team? And it's the team that they're joining. So I'm not expecting a frontline customer service rep to raise the bar of the executive team. It's a different skill set, different level of employee. But if that frontline customer service rep is going on a team of 10 reps, then that person needs to raise the bar. We were interviewing for one of our portfolio companies, and so we we uh we recruit for our portfolio companies because we have a bigger brand than they do, and so we can put really high-level talent in using my brand to grow their their business faster. So, it's a way of me growing the enterprise value of business without purposely using my face to grow it. So, I don't become key man risk, I just leverage my face to get the best talent into these companies, and that's why they grow so fast. Pro tip. But, so we were looking at a media buyer for one of our portfolio companies. And I and I think that the you know, they they passed a number of candidates, and they were like, "This is the final guy. We want you to talk to him." So, I said, "Fine." So, I talked to the candidate, and the guy was great. Nothing wrong with him. Seemed, you know, had had decent experience. And when I got off the call, I I got on the recruiter for my team was like, "Hey, so what you know, what do you think? Should I should I pass him along, or should we hire him?" And I was like, "I don't think so." He's like, "Why?" He's like, "He met all the all the requirements, he had the experience, he seemed like a nice guy." And I thought about it more, and I was like, "Name the other people on that team." So, he named
+
+## [03:00](https://www.youtube.com/watch?v=S2S0SUrDBJM&t=180s)
+
+all the other people, and I said, "Is that guy better than any of them?" And he was like, "No." And I was like, "Then we're making the company worse." And so, that person has to raise the bar of that team because think about the equal opposite. If every person that comes in lowers the bar of the team, you eventually dilute the company to a bunch of people who suck. But, if you maintain that bar, which is that this person has to increase the average of the team, then over time a company only improves and gets better. And as that person now is in the team, the whole the whole team's bar now raised a little bit. And so, we bring someone else in, the bar goes up. And if you're like, "Wait, that means that I have to keep hiring better and better people." You damn straight you do. That's the whole point. And a mentor of mine said this, and I just love this quote. He said, "Your best talent has yet to come. Your best talent is in the future. You haven't met them yet." And so, in me thinking about this, and I can pass that same advice along to you, is that the best employees, the best teammates, the best partners are in your future, not your past. If you like this video, and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million, and three businesses past 100 million into completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free, and since your business owner appreciates you, and enjoy.

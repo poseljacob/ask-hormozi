@@ -1,0 +1,34 @@
+---
+episode_id: "8qTThgkiimE"
+title: "“What Should Your Team Stop Doing?”"
+published: "2026-11-18"
+duration_seconds: 298
+episode_url: "https://www.youtube.com/watch?v=8qTThgkiimE"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# “What Should Your Team Stop Doing?”
+
+Video: [https://www.youtube.com/watch?v=8qTThgkiimE](https://www.youtube.com/watch?v=8qTThgkiimE)
+Published: 2026-11-18
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=8qTThgkiimE&t=0s)
+
+I think most entrepreneurs, I am as a human, I have become a control freak. Meaning I try to control about You're better at this than me of giving um of separating from tasks and trusting people you have to handle things. I'm still not great at that. I think I'd be >> Cuz you're so good. >> Well, thank you. I think though I think potentially I'd have been a wealthier man had I given a little bit more autonomy to people. I think I squeezed them a little bit when I was younger. But because I am a control freak, so it's this interesting dance I've had my entire career and even to this day of I'm a control freak yet I know the key to my progression, my growth, my expansion as a person and as an entrepreneur is my capacity to deal with uncertainty simultaneously. So, how do you navigate that wanting to control an outcome yet we I want you to discuss the concept of your ability to be out of control theoretically and deal with this mass a massive amount of uncertainty more than most people think they can handle. >> So, I think there's two parts to this at least that I that I think of immediately. So, the first is one of my favorite and I think underrated quotes as an entrepreneur from Jack Dorsey. He said um perfect all the details. Limit the number of details. >> [laughter] >> And so, I think that is like in a sense it's so elegant for like I think it's like I absolutely am a control freak at the thing that I think has the absolute greatest point of leverage >> Okay. >> in the business. And so, I keep that flexibility in my schedule so that I can go full in an attack three levels down, seven levels down in the company and be like, "Okay, what are we doing here? What are like what show me the text that we're sending for this very particular
+
+## [01:30](https://www.youtube.com/watch?v=8qTThgkiimE&t=90s)
+
+campaign?" And then I can scoop back out and then go somewhere else. Um so, I would say that from the the the maniacal control I think Elon's been an example of like he kind of has He's delegated everything and also nothing, but I think his >> Sheesh. >> his perspective is uh he's always attacking the rate limiter. That's the the verb that he uses. I use constraint, but whatever, it's the same idea. Like there's a bottleneck somewhere. There always is one. And I think your ability to identify where the bottleneck is is in some way predicated on your ability to recognize patterns and your skills as an entrepreneur. But if we think about entrepreneurship in general as our we are allocators of resources. And so we have limited resource, extremely limited when you compare to the resources of the world. Right. Time, money, energy, the limited attention of the team. We have this tiny little reservoir of resources. And all we have to do is we have to just continue to get higher returns than everyone else does on this tiny bit of resources just for the most part why the second thing on my wall is focus subtraction. It's how do I how do I subtract? What can I cut away? What can I prune from this tree in order to keep it growing? Um because left unchecked everything becomes weeds. Everything becomes cancerous. Everything overgrows because people want to take on more stuff and I think that success of entrepreneurship has three traits that are completely anti-human. It's something I've been thinking a lot about recently. Which is one, we like new [ __ ] Sorry. I don't cuss here. We like [clears throat] we like new stuff. >> Mhm. >> Number two, we like um we like stuff now. Um and number three, uh we want things easy. And low low energy. >> Mhm. >> And it is the exact opposite of what it takes to be successful as an entrepreneur because instead of wanting new stuff you have to uh be willing to
+
+## [03:00](https://www.youtube.com/watch?v=8qTThgkiimE&t=180s)
+
+do the old stuff for a long time. >> Over and over and over. >> And instead of uh uh so it's basically focus, one thing, patience for a long time, and then frustration tolerance, which is that if if at first you don't succeed you try again. And if you don't at first you don't succeed a hundred times you try again. Which is why I love the one one mantra. >> Yeah. Thank you. >> Um and so if you have those three things together, if I were to say I have this entrepreneur in front of me, he's actually a dum-dum, but once he starts a task he has a really hard time abandoning it, and he has an unlimited time horizon in terms of how he's thinking about doing this and he wants to do this for the rest of his life. He's keeping all of his assets in there. He's never going to sell it. And we knew that to be true. >> Mhm. >> And [ __ ] cannot fail because every time he does he just gets better. >> Yeah. >> It's hard to beat that guy. >> Those are the guys I bet on. The people I bet on. >> And and what's interesting and you've seen this too is that like almost all of those things have to do with behavior patterns and very little do with intelligence. >> Yes. >> And so when I think about that, like your business isn't scaling out for lack of information, but for lack of character. >> Mhm. >> And I think when you when you think about it that way, it's like, "Wow, when I'm presented in these conditions, I make the wrong decisions, because I've I've I've been reinforced for doing new things too much." >> Gosh. >> And so, when I when I try to adapt that for my own uh to to to answer the to loop back to the original question of uh the maniacal control, um I think a lot of the control is actually in trying to get the team to do less and
+
+## [04:30](https://www.youtube.com/watch?v=8qTThgkiimE&t=270s)
+
+do fewer, rather. >> Mhm. >> Um and I think that's where a lot of my, call it, exertion that I they should feel better when I come in, cuz I can tell them what not to do. >> Right. >> exactly what you mean. I think that's a terrible idea. We should not do that. >> Yeah. I can't give you every single SOP. That would be ridiculous. It would be like this long. But, these are the top five SOPs that we have used to scale that Leila [music] actually put together for us, cuz she's really been the one who operates the business. And so, yeah, I don't know what's inside of it. But, um it's good. So, be sure to check it out, cuz Leila made it, and she makes good stuff. [music] It's free.

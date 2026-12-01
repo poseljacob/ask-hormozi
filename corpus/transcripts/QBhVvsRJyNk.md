@@ -1,0 +1,34 @@
+---
+episode_id: "QBhVvsRJyNk"
+title: "If I Wanted to Outwork My Excuses, I'd Work 28 Hours a Week"
+published: "2026-09-14"
+duration_seconds: 335
+episode_url: "https://www.youtube.com/watch?v=QBhVvsRJyNk"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# If I Wanted to Outwork My Excuses, I'd Work 28 Hours a Week
+
+Video: [https://www.youtube.com/watch?v=QBhVvsRJyNk](https://www.youtube.com/watch?v=QBhVvsRJyNk)
+Published: 2026-09-14
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=QBhVvsRJyNk&t=0s)
+
+Alex, Leila, do you think you would be successful if you start in the United Kingdom? Leila >> [sighs and gasps] >> Like What do you want me to say here? Like what do you The question I have about this question is what do you What are you going to get out of it? Out of my answer. Let's play out both scenarios. Let's say I say yes, I think I'd be successful in the United Kingdom. Then you might be like, well, you don't really understand how hard it is here. There's tall poppy syndrome. Uh you know, it's you know, it's more anti-business here, blah blah blah blah blah. Okay. So then you just questioned my ability to work harder and and and suffer and have tolerance of pain. Okay, fine. Um if I say um I don't think I would succeed in the UK, then it's like, okay, good. I have an excuse now to not try hard. Like we're dealt the cards we're dealt. And like you can wish for different cards, but the hand that you have is the hand that you have. And so you play the ones you got. If you're If you're born 5'5" and you want to be 7 ft, you can wish for it all you want. You're going to stay the same height. But you can just be like, well, people who are 5'5" live a lot longer than people who are 7 ft tall. Like every position has an advantage. And I think that is like that is what I will leave you with, which is that every position on the board, whether you're the experienced person in a marketplace or you're brand new, has an advantage. And so if you can only see the disadvantage of your position, you have a losing mentality, which means you need to reframe how you're thinking
+
+## [01:30](https://www.youtube.com/watch?v=QBhVvsRJyNk&t=90s)
+
+about it. If it's hard in the UK to start a business, guess what? It's hard for [ __ ] your competition, too. Right? Which means it's harder for them, which means that you can try a little harder, because at the end of the day, who you are competing against is other humans. Like please take this in. Like you are just competing against other humans. And even then, you're not even competing against them. You're competing against you. You're competing against the couch. You're competing against distraction. You're competing against uh conflicting goals, conflicting priorities. You're competing against against against notifications and and and and Facebook and and all these things that are popping up and distracting you. Like that's what you're actually competing against. If you actually worked like truly worked, truly focused for and I'm going to I'm going to say a crazy number. If you actually truly dedicated yourself to working for 4 to 6 hours a day and I mean like put a timer on and the moment you look away you stop and then restart the timer for truly 4 to 6 hours of work every single day. And I'm saying 7 days a week. 28 hours a week of work. Oh my god. Right? You would be a further ahead than most people cuz most people don't do jack [ __ ] They sit in front of the computer and it's just like the the little story I was telling earlier which I'll I'll I'll wrap with which is when I did the little construction remodel of my gym and I had to you know jackhammer the floor and then re- relay you know the rubber on the flooring and all that stuff and then paint it and all that jazz. I could I could look at the walls, I could look at the floors, I could show up, but like unless I did it, it didn't get done. And I think a lot of people are showing up to work expecting the work to somehow
+
+## [03:00](https://www.youtube.com/watch?v=QBhVvsRJyNk&t=180s)
+
+happen and expecting for life to give them credit for being there. And sure, showing up is half the battle, but the other half is [ __ ] winning and working when you're there. And so I think this question of like would you be successful if you were born in Pakistan or India? Like I don't know and how does it serve you? Because if you are born in in the third world or UK cuz like the person who asked this question about this who's in the UK, it's like well you weren't born in Mongolia, bro. You weren't born in in in in sub-Saharan Africa. So like you're you're in one of the most developed countries in the world. Like you already you already you're already born on on on third base just cuz you're in like a developed country. It's a very small There's There just within the UK and the US is 370 million people out of 8 billion. You got a 4% shot and you've already you've already rolled the dice and got a one out of 25 chance. You already one out of 25 in terms of your luck right now. And if you're a guy, great, double that. Now you're one out of 50. Right? And so just this idea that you ask the question because you want the excuse for for your current condition, but it changes nothing. Whether I'm successful or not in Pakistan, maybe if I'm in in whatever country you're in, maybe I'm not successful. And what does that do for you? It protects your ego. That's what you have to be real about. It protects your ego. So either you want it or don't. But the blame finger has to go this way. Because it's the only thing you can
+
+## [04:30](https://www.youtube.com/watch?v=QBhVvsRJyNk&t=270s)
+
+control. You might have a disadvantage, and there's nothing you can do about it. So you do what you can, right? You do what you can control. And so I will finish with how I started. Stand tall. Don't crack. Endure. You can die tomorrow. Today, you do the only thing you can do. You fight. You rage on. You do what you came to do. You finish what you started. No matter how much it costs, how long it takes, or how much it hurts, because you said you would. With that, lock in. Appreciate you guys. Uh hope you guys had an amazing and enjoyable live, and I'll see you guys in the next one. If you like this video and you're business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so you can click here and you can check it out. Again, absolutely free, and since you're business owner, appreciate you, and uh enjoy.

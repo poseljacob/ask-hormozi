@@ -1,0 +1,38 @@
+---
+episode_id: "pwDOoLYxNy0"
+title: "Small Jobs Use the Same Team. Why Are You Selling More of Them?"
+published: "2026-11-27"
+duration_seconds: 365
+episode_url: "https://www.youtube.com/watch?v=pwDOoLYxNy0"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# Small Jobs Use the Same Team. Why Are You Selling More of Them?
+
+Video: [https://www.youtube.com/watch?v=pwDOoLYxNy0](https://www.youtube.com/watch?v=pwDOoLYxNy0)
+Published: 2026-11-27
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=pwDOoLYxNy0&t=0s)
+
+Hi. My name is Mia, and we do balloon and flower decorations. >> Balloon and flower. Okay. >> Yeah, to people who want to throw a party. >> Can you go here? >> Yeah. >> Just so they can hear you. >> Okay. Our revenue is 400k. And we would like for 2025 to be to a million. >> Okay. >> Well, what's stopping me? We went through like a strategy to go from small events to bigger events because we wanted to do a higher ticket client. So what we were doing is over delivering, making it bigger than they already paid for. So the next one is going to see what we already did and make it even bigger and bigger. That's how we we went here. [clears throat] >> All right. >> So what is your advice? Is this something that we need to continue doing or because we are in that position that our events are pretty big now, but I feel like we don't have the good amount of percentage of closing deals with >> Okay. >> high ticket clients. >> So interest. Okay. So how different is the deliverable in terms of your operational strain for small, middle, big events? Like is it is it Cuz so it gets it's it's important to zero in on an avatar if the operations or the delivery is materially different because then it basically it's like you have two different businesses, and you don't want that. But if if if let's say
+
+## [01:30](https://www.youtube.com/watch?v=pwDOoLYxNy0&t=90s)
+
+let's say I have a painting business, whatever. And me painting something this big or this big is more or less still me with a brush and paint, and it just takes me less time to do this than it takes me to do this, then I'm way more flexible on having a product that can serve a smaller avatar that might there might be a lot of volume with. >> Exactly. >> And so that's the question to you. Is it materially different? Is it very different to have big people small people? >> Um >> Little people. >> It um it it is different. Like there's there's a significant difference. But we're still going to use kind of the same time to do the same thing. Like if I'm going to an event to do an event and it's small, I'm still going to use kind of the same time that I would use for the particular event. >> margins. >> Yeah. >> Oh, okay. Yeah, if it costs you the same and you just have to charge less, I'm not a fan. [laughter] Um so it said differently, if you could have only the bigger events, would you just do that? >> I would definitely >> you have a lead gen issue. >> Okay. >> So you have to be able to get the type of customers that you want for marketing and advertising. That's the issue. So it's so this is actually this is great because this is a common thing where it's like should I change my business model >> Yeah. >> because I only have this many of this person? Well, unless the marketplace like given your revenue now if you were at like call it 30 million a year or 80 million 100 million a year, I'd be like
+
+## [03:00](https://www.youtube.com/watch?v=pwDOoLYxNy0&t=180s)
+
+you might have a material you might have a huge chunk of the market. And so at that point it's like it's a strategic move of like okay we're going to we're going to try and capture this other market too. And we have a way of going after these small minnows with a much leaner process that we can get down to just as good of margins as our big one because we've gotten really efficient so that we can serve those people faster, it doesn't take our time, blah blah blah blah. Right? That would make sense. But given the fact that you're at 400 a year, we just need to get more customers that are already fed. >> Exactly. >> So yeah, that's that's what I'd be focused on. And so let's click one more. So how are you getting your customers right now? >> So everything is through referrals and paid ads on Instagram. >> Okay. What percentage is paid ads? >> Uh I'm sorry? >> What percentage of the business is paid ads? >> Um around I think it's around 80% >> Okay. So yeah, so majority ads. Okay, fine. >> Yeah. It's mostly mostly ads. >> Okay. So what stops you from spending more money on ads? Well, let's do that. [laughter] Yeah, let's do that. Forget the forget the the small fries. If you can just spend more and you still have good LTV to [laughter] CAC, so how much it costs you to get a customer versus how much you make, if that's still good, if you >> it it's it's good right now. It's like 58 1. >> [laughter] >> So No, you have a So it's great. I think you just need to you just need to gas it. You need to Just push down. I've scaled two brick and mortar chains to over 30 locations. [music] I've scaled the gym licensing business to 5,000 locations, which I
+
+## [04:30](https://www.youtube.com/watch?v=pwDOoLYxNy0&t=270s)
+
+then exited at 46.2 [music] million. I did 100 million dollar launch which was selling my book in a weekend, [music] 100 million dollars in sales. We had advisory practice that does just under 100 and then we have a portfolio overall that does over 250 million dollars per year. And so [music] I only say that for people who don't know who I am or why you should believe [music] the next two sentences that come out of my mouth, which is if you want to scale, I can help. I'm not saying that you're going to get there. I'm not saying it's not going to be work. I'm also not saying it's going to be pain free. Certainly it's going to [music] suck for most of it. But I can show you the stuff that we did to hit 100 million dollars plus also in [music] software. I forgot about that one. And so businesses behave in patterns and the more data you have, the more predictive power you have with the patterns that you create. [music] And so having done the zero to 100 million dollar scaling three times now, I can tell you these are the things that we did and [music] this tool, which is free that you can get in less than 10 seconds without talking to anybody, uh will tell you where you're at. It'll give you 90 minute video on each department of what you need to do. [music] And if you're like, wow, that sounds like a lot, it's because I was going to originally either make this a product that I was going to sell or as an internal tool for my own team to analyze businesses. But then I thought, what if I just gave it away for free and then people grew [music] and then associated that growth with me and liked me more. And so that's what I'm doing. So if you are a business owner and you're looking to scale, especially million [music] dollars plus, grab this less than 10 seconds. And on the thank you page, if you like our team that [music] has a lot of experience scaling bigger businesses to help you out, you can come out in person, we work [music] in depth with you across the different departments to figure out where the point of greatest leverage is [music] to help you scale faster. So if that's
+
+## [06:00](https://www.youtube.com/watch?v=pwDOoLYxNy0&t=360s)
+
+interesting, grab that for free and maybe I'll see you here in person.

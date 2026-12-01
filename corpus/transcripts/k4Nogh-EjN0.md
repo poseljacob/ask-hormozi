@@ -1,0 +1,30 @@
+---
+episode_id: "k4Nogh-EjN0"
+title: "If You Are Starting With Little Money, Build Earning Skills"
+published: "2026-11-10"
+duration_seconds: 254
+episode_url: "https://www.youtube.com/watch?v=k4Nogh-EjN0"
+channel: "MoreMozi"
+channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
+transcript_source: "automatic_captions"
+---
+
+# If You Are Starting With Little Money, Build Earning Skills
+
+Video: [https://www.youtube.com/watch?v=k4Nogh-EjN0](https://www.youtube.com/watch?v=k4Nogh-EjN0)
+Published: 2026-11-10
+Transcript source: automatic captions
+
+> Captions may contain transcription errors. Verify important details against the linked video.
+
+## [00:00](https://www.youtube.com/watch?v=k4Nogh-EjN0&t=0s)
+
+When you're broke, every dollar means so much to you. But and you want to see the dollars in your bank account go up. But I never made that my goal. I made the amount of money I made every month my goal. Because I saw that as my like potential energy versus stored energy. Not to get I mean whatever physics people, you get what I'm saying. And so I was willing to take that stored energy and reinvest it to take $5,000 a month in income to make it $6,000 a month. Cuz I knew that over a year I was going to make 12. And so if it cost me two to make the 12 in income, I would make that trade every time. And so whenever I'd save up a small like nut, now obviously I've always been pretty good at about spending money. Like I I I haven't had that that habit. So like again, foundations. Like first it's your fault. Second, spend less than you make. Third, take all of the excess and spend it on making more. Because if you're making minimum wage, I'm going to say what you probably already know. You're not going to get ahead. Like you're not going to save your way there. You're not. Like everyone loves to tell the story of that one girl at McDonald's, but you know they don't tell? The other 100 million people who've worked at McDonald's over the over the world who didn't make it. And like the outcome they're talking about is like she made a million dollars over 40 years of working at McDonald's. Like you can shoot for more. And so like take the money you make, live on nothing, and the hard part is to swallowing the pride for the fact that in the short term everyone's going to be
+
+## [01:30](https://www.youtube.com/watch?v=k4Nogh-EjN0&t=90s)
+
+right when they say that you're amounting to nothing. And that's the tough part. That's the glass that you have to you have to swallow, that you have to pull towards you. And [snorts] there's just no other way. Like you have to learn the skills. Now, I mean to be fair, YouTube didn't exist when I >> [laughter] >> when I was doing this. And like Instagram was like a new platform. So like all this stuff like the stuff we have today is crazy. Like the fact that these videos in this podcast like all this stuff didn't exist. Like I remember when podcasting came out. Like, I was already a business owner. None of this stuff existed. But, at the time I just took all the money I had. And I I want to I want to make this point again is that people think that the money is about buying courses and stuff like that. And you can. Like, there's nothing wrong with that. I've learned a ton from a lot of stuff that I've bought, to be really honest with you. But, I think that I've always had an amazing return on education because I always did it. And I think like I always wanted to be the best student in every class. And I was good at school. And I And I I just took business as a different another type of school. But, part of the expenses that come into like when you take that money for is experiments that fail. And so, one of the things that happens when you're broke is that you bet on stuff and then it doesn't work and people feel like they're back at zero. But, you're not back at zero. You're at where you were plus one experience. Plus two experiences. Plus three experiences. Plus four experiences. But, when you have plus 18 experiences, all of a sudden boop, you level up one. You get experience points. There's a reason in video games called experience points. So, you didn't trade it for nothing. You got an experience point. And then with enough experience points, you get to the next level. And so, I
+
+## [03:00](https://www.youtube.com/watch?v=k4Nogh-EjN0&t=180s)
+
+think if you just even thought about it like that, it's not a loss, but an experience point. It could get you could bridge the gap between your current income level and the income level that you want to get to. And then guess what? There's more experience points that you have to get there. And those experience points also cost more money. Because when you take a bet in the beginning, and when I say it costs money, it's like if you run an ad and it doesn't work, it costs money. If you want to set up a Shopify store or an e-commerce store and you spend 30, 40, 50 bucks a month, whatever, it costs money. Um and it does you know, like all of these things cost money to start. Now, mind you, it costs a lot less than it did in the '20s when you had to mortgage your house and guarantee that you'd win or you'd lose everything forever. Um so, like the bar hasn't never been lower than it is now. But, there still is a bar and you have to get over it. And I still think that the vast majority of the that people trying to get over has nothing to do with the difficulty of business, but the first step, the foundation, which is it is my fault that I am here. And in it being my fault, I am the one who can get me out of it. If you like this video and you're a business owner who wants to break through your current revenue ceiling, I distilled every lesson from scaling 10 businesses past 10 million and three businesses past 100 million into a completely free scaling roadmap that I've used to go from zero to one, zero to 10, and zero to 100 plus. And so, you can click here and you can check it out. Again, absolutely free. And since you're a business owner, I appreciate you, and enjoy.

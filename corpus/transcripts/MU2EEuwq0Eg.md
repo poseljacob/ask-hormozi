@@ -1,6 +1,6 @@
 ---
 episode_id: "MU2EEuwq0Eg"
-title: "Not Getting What You Want? Your Model Is Wrong"
+title: "If You Don't Have What You Want, Read This"
 published: "2026-07-26"
 duration_seconds: 308
 episode_url: "https://www.youtube.com/watch?v=MU2EEuwq0Eg"
@@ -9,7 +9,7 @@ channel_id: "UCrvchO1h6lWZAuGaa1LqX9Q"
 transcript_source: "automatic_captions"
 ---
 
-# Not Getting What You Want? Your Model Is Wrong
+# If You Don't Have What You Want, Read This
 
 Video: [https://www.youtube.com/watch?v=MU2EEuwq0Eg](https://www.youtube.com/watch?v=MU2EEuwq0Eg)
 Published: 2026-07-26
