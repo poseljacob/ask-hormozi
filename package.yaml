@@ -1,9 +1,9 @@
 source: "https://github.com/poseljacob/ask-hormozi"
 name: hq-pack-ask-hormozi
-version: 0.3.0
+version: 0.3.1
 publisher: '@poseljacob'
 access: public
-description: 'Search 3,966 bundled MoreMozi transcripts locally with QMD and answer questions with timestamped YouTube citations. The pack ships the corpus, an HQ runtime wrapper, and the ask-hormozi skill; installation never downloads videos, audio, captions, or transcripts.'
+description: 'Search 3,966 MoreMozi transcripts locally with QMD and answer questions with timestamped YouTube citations. The pack ships an HQ runtime wrapper and the ask-hormozi skill. Setup fetches the prebuilt transcript archive once from the GitHub release and verifies its checksum; it never contacts YouTube or downloads video, audio, or captions.'
 requires:
   hqCore: '>=12.0.0'
 type: skill

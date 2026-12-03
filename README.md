@@ -3,8 +3,9 @@
 Ask Hormozi ships a Markdown corpus for Alex Hormozi's
 [MoreMozi](https://www.youtube.com/@MoreMozi) channel and gives AI coding
 agents a skill for answering questions with video-level, timestamped sources.
-Installation builds only the local QMD index; it does not download video,
-audio, captions, or transcripts.
+Installation builds the local QMD index and never contacts YouTube or downloads
+video, audio, or captions. Marketplace installs fetch the prebuilt Markdown
+corpus once from this repository's GitHub release.
 
 The current corpus snapshot contains 3,966 videos, 3,966 readable transcripts,
 and 22,024 timestamped segments.
@@ -37,10 +38,14 @@ hq install https://github.com/poseljacob/ask-hormozi
 bash core/scripts/hq-ask-hormozi setup
 ```
 
-The second command prepares the Markdown already bundled in the pack and creates
-the local QMD index. Marketplace installs unpack a compressed copy of the same
-timestamped Markdown locally to stay within the marketplace artifact limit.
-Neither path downloads video, audio, captions, or transcripts during setup.
+The second command prepares the timestamped Markdown and creates the local QMD
+index. GitHub installs already contain the Markdown. The full corpus is larger
+than the marketplace artifact limit, so marketplace installs carry
+`corpus/segments.remote` instead: the URL of the compressed segments archive
+attached to the matching GitHub release, plus its SHA-256. Setup downloads that
+archive once, refuses to unpack it if the checksum does not match, and then
+indexes it. Neither path contacts YouTube or downloads video, audio, or
+captions.
 
 Start a fresh Codex or Claude Code session from HQ, invoke `/ask-hormozi`, and
 ask a normal question:
